@@ -36,10 +36,30 @@ export default function Healthcare() {
     const [selectedDoctor, setSelectedDoctor] = useState(null);
 
     const doctors = useMemo(() => {
-        return doctorsData.map((doc) => ({
+        const list = doctorsData.map((doc) => ({
             ...doc,
             image: resolveImage(doc.image)
-        })).sort((a, b) => a.speciality.localeCompare(b.speciality));
+        }));
+        // Group by speciality (department) preserving order
+        const grouped = {};
+        list.forEach((doc) => {
+            const dept = doc.speciality;
+            if (!grouped[dept]) grouped[dept] = [];
+            grouped[dept].push(doc);
+        });
+        // Sort each department's doctors by employment type order
+        const typeOrder = { "full-time": 0, "regular-op": 1, "part-time": 2 };
+        Object.values(grouped).forEach((arr) => {
+            arr.sort((a, b) => {
+                const orderA = typeOrder[a.type] ?? 3;
+                const orderB = typeOrder[b.type] ?? 3;
+                if (orderA !== orderB) return orderA - orderB;
+                return a.name.localeCompare(b.name);
+            });
+        });
+        // Flatten back preserving department order
+        const orderedDepts = Object.keys(grouped).sort();
+        return orderedDepts.flatMap((dept) => grouped[dept]);
     }, []);
 
     // ⭐ AUTO SPECIALITY DROPDOWN
@@ -122,7 +142,7 @@ export default function Healthcare() {
                         />
 
                         <h3 className="mt-4 font-bold text-lg sm:text-xl text-blue-900 leading-snug">
-                            {doc.name}
+                            {doc.name} {doc.type && (<span className="inline-block bg-blue-100 text-blue-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded">{doc.type === 'full-time' ? 'FULL TIME' : doc.type === 'regular-op' ? 'REGULAR OP' : 'PART TIME'}</span>)}
                         </h3>
 
                         <p className="text-gray-600 text-sm mt-1">
