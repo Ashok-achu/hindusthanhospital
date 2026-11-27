@@ -59,7 +59,13 @@
     ],
     "doctors": [
       {
-        "name": "Dr. S. Saranya Vishumathy",
+        "name": "Dr. Venkatesh",
+        "designation": "Anaesthesiologist",
+        "image": "assets/Final/Dummydoctor.jpg",
+        "description": "Experienced anaesthesiologist specializing in general, regional and emergency anesthesia care."
+      },
+      {
+        "name": "Dr. Saranya Vishnumathy",
         "designation": "Senior Anaesthetist",
         "image": "assets/Final/DR. S.SARANYA VISHUMATHY.jpg",
         "description": "Experienced anaesthetist specializing in perioperative anesthesia care and critical care management."
@@ -69,12 +75,6 @@
         "designation": "Intensivist & Anaesthesiologist",
         "image": "assets/Final/Dr. Alwin.png",
         "description": "Specialist in intensive care medicine, critical care monitoring, ventilator support and perioperative anesthesia care."
-      },
-      {
-        "name": "Dr. Venkatesh",
-        "designation": "Anaesthesiologist",
-        "image": "assets/Final/Dummydoctor.jpg",
-        "description": "Experienced anaesthesiologist specializing in general, regional and emergency anesthesia care."
       }
     ],
     "gallery": []
@@ -233,6 +233,11 @@
       "Diabetic Foot Lab"
     ],
     "doctors": [
+      {
+        "name": "Dr. Venkatesh",
+        "designation": "General Physician & Diabetologist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
       {
         "name": "Dr. M. Senthil Kumar",
         "designation": "General Physician & Diabetologist",
@@ -458,10 +463,25 @@
         "description": "Leading Neurosurgeon with extensive expertise in neurovascular surgery, brain tumor micro-surgery, complex skull base procedures, and neuro-trauma management."
       },
       {
-        "name": "Dr. Ram Kumar",
+        "name": "Dr. Anandha Shanmugaraj",
+        "designation": "Consultant Neurosurgeon",
+        "image": "assets/Final/DR. ANAND SHANMUGARAJ.jpg"
+      },
+      {
+        "name": "Dr. Eswaramoorthy",
+        "designation": "Consultant Neurosurgeon",
+        "image": "assets/Final/DR. ESWARAN MOORTHY.jpg"
+      },
+      {
+        "name": "Dr. S. Ram Kumar",
         "designation": "Neurologist",
         "image": "assets/Final/DR Ramkumar.jpeg",
         "description": "Expert Neurologist providing comprehensive, compassionate, and evidence-based care for disorders of the brain, spinal cord, nerves, muscles, and sleep."
+      },
+      {
+        "name": "Dr. C.J. Selvakumar",
+        "designation": "Neurologist",
+        "image": "assets/Final/Dummydoctor.jpg"
       }
     ],
     "gallery": [],
@@ -875,9 +895,9 @@
         "image": "assets/Final/DR.PONNI SUNDER.jpg"
       },
       {
-        "name": "Dr. S. Abinaya",
+        "name": "Dr. Malathy",
         "designation": "Obstetrician & Gynaecologist",
-        "image": "assets/Final/DR.S.ABINAYA.jpg"
+        "image": "assets/Final/Dummydoctor.jpg"
       },
       {
         "name": "Dr. K. Kokila",
@@ -885,12 +905,32 @@
         "image": "assets/Final/DR.K.KOKILA.jpg"
       },
       {
-        "name": "Dr. Geetharaani",
+        "name": "Dr. S. Abinaya",
+        "designation": "Obstetrician & Gynaecologist",
+        "image": "assets/Final/DR.S.ABINAYA.jpg"
+      },
+      {
+        "name": "Dr. S. Geetha Rani",
         "designation": "Obstetrician & Gynaecologist",
         "image": "assets/Final/Dummydoctor.jpg"
       },
       {
-        "name": "Dr. Prema",
+        "name": "Dr. Kiruthika Selvanayaki",
+        "designation": "Obstetrician & Gynaecologist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Prema Nalligounder",
+        "designation": "Obstetrician & Gynaecologist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Uthra Priyadharshini",
+        "designation": "Obstetrician & Gynaecologist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Kavitha",
         "designation": "Obstetrician & Gynaecologist",
         "image": "assets/Final/Dummydoctor.jpg"
       }
@@ -987,9 +1027,19 @@
         "description": "Dr. K. Vinodh specializes in joint replacement surgery, trauma care and arthroscopic procedures."
       },
       {
-        "name": "Dr. Jayakumar",
-        "designation": "Visiting Consultant - Orthopaedics",
+        "name": "Dr. N. Balasubramanian",
+        "designation": "Orthopaedic Surgeon",
         "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Jeff Walter",
+        "designation": "Orthopaedic Surgeon",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. R. Jayakumar",
+        "designation": "Orthopaedic & Arthroscopy Surgeon",
+        "image": "assets/Final/DR.R. JAYAKUMAR.jpg"
       }
     ],
     "gallery": [],
@@ -1042,20 +1092,20 @@
     ],
     "doctors": [
       {
-        "name": "Dr. P. Senthil Kumar",
-        "designation": "Neonatologist",
-        "image": "assets/Final/DR. P. SENTHILKUMAR.jpg",
-        "description": "Specialist in neonatal intensive care, premature baby management, and advanced newborn treatments."
-      },
-      {
         "name": "Dr. V. Shanmugapriya",
         "designation": "Paediatrician",
         "image": "assets/Final/DR. V. SHANUMGAPRIYA.jpg",
         "description": "Expert in pediatric medicine, child growth monitoring, immunization, and comprehensive child healthcare."
       },
       {
-        "name": "Dr. Sathiyan",
-        "designation": "Consultant ENT Surgeon",
+        "name": "Dr. P. Senthil Kumar",
+        "designation": "Neonatologist",
+        "image": "assets/Final/DR. P. SENTHILKUMAR.jpg",
+        "description": "Specialist in neonatal intensive care, premature baby management, and advanced newborn treatments."
+      },
+      {
+        "name": "Dr. Sathyan V.K",
+        "designation": "Consultant Paediatrician",
         "image": "assets/Final/Dummydoctor.jpg"
       }
     ],
@@ -1219,10 +1269,15 @@
     ],
     "doctors": [
       {
-        "name": "Dr. Ram Kumar",
+        "name": "Dr. S. Ram Kumar",
         "designation": "Neurologist",
         "image": "assets/Final/DR Ramkumar.jpeg",
         "description": "Expert Neurologist providing comprehensive, compassionate, and evidence-based care for disorders of the brain, spinal cord, nerves, muscles, and sleep."
+      },
+      {
+        "name": "Dr. C.J. Selvakumar",
+        "designation": "Neurologist",
+        "image": "assets/Final/Dummydoctor.jpg"
       }
     ],
     "gallery": []
@@ -1298,24 +1353,24 @@
     ],
     "doctors": [
       {
-        "name": "Dr. M.R. Jayamohan Unnithan",
+        "name": "Dr. M.R. Jaymohan Unnithan",
         "designation": "Senior Pulmonologist",
         "image": "assets/Final/DR. M.R. JAYMOHAN UNNITHAN.jpg"
       },
       {
-        "name": "Dr. K. Srikanth",
+        "name": "Prof. Dr. K. Srikanth",
         "designation": "Pulmonologist",
         "image": "assets/Final/DR. K.SRIKANTH.jpg"
-      },
-      {
-        "name": "Dr. V. Nandagopal",
-        "designation": "Consultant Pulmonologist",
-        "image": "assets/Final/Dr. Nandagopal.png"
       },
       {
         "name": "Dr. S. Nagarajan",
         "designation": "Pulmonologist",
         "image": "assets/Final/DR. S. NAGARAJAN.jpg"
+      },
+      {
+        "name": "Dr. V. Nandagopal",
+        "designation": "Consultant Pulmonologist",
+        "image": "assets/Final/Dr. Nandagopal.png"
       }
     ],
     "gallery": [
@@ -1614,8 +1669,23 @@
     ],
     "doctors": [
       {
-        "name": "Dr. Karthik Mathivanan",
+        "name": "Dr. Karthik Mathivannan",
         "designation": "Gastroenterology Surgeon",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Vimalraj Velayudham",
+        "designation": "Surgical Gastroenterologist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Ajay",
+        "designation": "Surgical Gastroenterologist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Puppala Venkata Sagar",
+        "designation": "Surgical Gastroenterologist",
         "image": "assets/Final/Dummydoctor.jpg"
       }
     ],
@@ -1641,7 +1711,18 @@
       "Substance Use Disorder Support",
       "Child & Adolescent Mental Health"
     ],
-    "doctors": [],
+    "doctors": [
+      {
+        "name": "Dr. Vinod Balaji K",
+        "designation": "Consultant Psychiatrist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Rajakumar",
+        "designation": "Consultant Psychiatrist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      }
+    ],
     "gallery": []
   },
   {
@@ -1672,6 +1753,16 @@
         "designation": "Medical Oncologist",
         "image": "assets/Final/Dummydoctor.jpg",
         "description": "Consultant Medical Oncologist specializing in systemic cancer therapy, chemotherapy, targeted therapies and comprehensive oncology care."
+      },
+      {
+        "name": "Dr. Balamurugan",
+        "designation": "Oncologist",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Prabagaran",
+        "designation": "Oncologist",
+        "image": "assets/Final/Dummydoctor.jpg"
       }
     ],
     "gallery": []
@@ -1697,7 +1788,18 @@
       "Deep Vein Thrombosis Treatment",
       "Dialysis Access Procedures"
     ],
-    "doctors": [],
+    "doctors": [
+      {
+        "name": "Dr. Prakash Ramamoorthy",
+        "designation": "Vascular Surgeon",
+        "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. Ganesan",
+        "designation": "Vascular Surgeon",
+        "image": "assets/Final/Dummydoctor.jpg"
+      }
+    ],
     "gallery": []
   },
   {
@@ -1722,7 +1824,13 @@
       "Emergency Cardiothoracic Interventions",
       "Post-operative Critical Care"
     ],
-    "doctors": [],
+    "doctors": [
+      {
+        "name": "Dr. Elavarsan",
+        "designation": "Cardiothoracic Surgeon",
+        "image": "assets/Final/Dummydoctor.jpg"
+      }
+    ],
     "gallery": []
   },
   {
