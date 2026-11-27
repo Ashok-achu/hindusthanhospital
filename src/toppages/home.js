@@ -9,10 +9,13 @@ import {
   FaCalendarAlt, FaUser, FaArrowRight, FaUserMd,
   FaAmbulance, FaMicroscope, FaHandHoldingHeart,
   FaBrain, FaLungs, FaProcedures, FaTooth,
-  FaBed, FaFlask, FaShieldAlt, FaTrophy,
+  FaBed, FaTint, FaShieldAlt, FaTrophy,
   FaMedal, FaStar, FaCheckCircle, FaHospital,
-  FaSyringe, FaWheelchair, FaPhoneAlt, FaEnvelope,
-  FaChevronDown, FaChevronLeft, FaChevronRight
+  FaPills, FaWheelchair, FaPhoneAlt, FaEnvelope,
+  FaChevronDown, FaChevronLeft, FaChevronRight,
+  FaGem, FaCrown, FaAward, FaShoePrints,
+  FaNotesMedical, FaHandHoldingMedical, FaRibbon,
+  FaMale, FaFemale
 } from "react-icons/fa";
 
 import "slick-carousel/slick/slick.css";
@@ -209,24 +212,24 @@ function StatCard({ icon, value, suffix, label, delay }) {
    Departments data (unchanged)
 ───────────────────────────────────────── */
 const DEPARTMENTS = [
-  { name: "Anaesthesiology", slug: "anaesthesiology", icon: <FaUserMd />, color: "#1D469E", desc: "Perioperative care and pain management" },
-  { name: "Cardiology", slug: "cardiology", icon: <FaHeartbeat />, color: "#B61B1F", desc: "Advanced cardiac care and interventions" },
-  { name: "Diabetology & General Medicine", slug: "diabetology-general-medicine", icon: <FaStethoscope />, color: "#8F1519", desc: "Diabetes and internal medicine specialists" },
-  { name: "Emergency Care", slug: "emergency-care", icon: <FaAmbulance />, color: "#6E1013", desc: "24/7 emergency and trauma services" },
-  { name: "ENT & Head and Neck Surgery", slug: "ent", icon: <FaUserMd />, color: "#0F2C6A", desc: "Expert ENT and head-neck surgical care" },
-  { name: "Neuroscience", slug: "neuro", icon: <FaBrain />, color: "#14357F", desc: "Neuro Surgery & Neurology divisions" },
-  { name: "General & Laparoscopic Surgery", slug: "general-surgery", icon: <FaStethoscope />, color: "#3F68BE", desc: "Minimally invasive and general surgery" },
-  { name: "Gastroenterology", slug: "gastroenterology", icon: <FaUserMd />, color: "#C9962B", desc: "Digestive and gastrointestinal care" },
-  { name: "Intensive Care Unit", slug: "icu", icon: <FaHandHoldingHeart />, color: "#0F2C6A", desc: "Critical care and intensive monitoring" },
-  { name: "Nephrology", slug: "nephrology", icon: <FaUserMd />, color: "#1D469E", desc: "Kidney disease and renal care" },
-  { name: "Obstetrics & Gynaecology", slug: "obgyn", icon: <FaBaby />, color: "#B61B1F", desc: "Women's health and maternity care" },
-  { name: "Orthopaedics", slug: "orthopaedics", icon: <FaBone />, color: "#C9962B", desc: "Bone, joint and trauma specialists" },
-  { name: "Neonatology & Paediatrics", slug: "neonatology-paediatrics", icon: <FaBaby />, color: "#A87A1E", desc: "Comprehensive child and newborn care" },
-  { name: "Paediatric Surgery", slug: "paediatric-surgery", icon: <FaUserMd />, color: "#8F1519", desc: "Specialized surgical care for children" },
-  { name: "Pulmonology", slug: "pulmonology", icon: <FaLungs />, color: "#14357F", desc: "Respiratory and lung disease treatment" },
-  { name: "Radiology", slug: "radiology", icon: <FaMicroscope />, color: "#1D469E", desc: "Advanced diagnostic imaging services" },
-  { name: "Physical Medicine & Rehabilitation", slug: "rehab", icon: <FaWheelchair />, color: "#3F68BE", desc: "Physiotherapy and rehabilitation services" },
-  { name: "Urology", slug: "urology", icon: <FaProcedures />, color: "#B61B1F", desc: "Urinary tract and urological treatments" },
+  { name: "Anaesthesiology", slug: "anaesthesiology", icon: <FaUserMd />, color: "#38BDF8", desc: "Perioperative care and pain management" },
+  { name: "Cardiology", slug: "cardiology", icon: <FaHeartbeat />, color: "#FF4D5A", desc: "Advanced cardiac care and interventions" },
+  { name: "Diabetology & General Medicine", slug: "diabetology-general-medicine", icon: <FaStethoscope />, color: "#FB923C", desc: "Diabetes and internal medicine specialists" },
+  { name: "Emergency Care", slug: "emergency-care", icon: <FaAmbulance />, color: "#F43F5E", desc: "24/7 emergency and trauma services" },
+  { name: "ENT & Head and Neck Surgery", slug: "ent", icon: <FaUserMd />, color: "#2DD4BF", desc: "Expert ENT and head-neck surgical care" },
+  { name: "Neuroscience", slug: "neuro", icon: <FaBrain />, color: "#A78BFA", desc: "Neuro Surgery & Neurology divisions" },
+  { name: "General & Laparoscopic Surgery", slug: "general-surgery", icon: <FaStethoscope />, color: "#60A5FA", desc: "Minimally invasive and general surgery" },
+  { name: "Gastroenterology", slug: "gastroenterology", icon: <FaUserMd />, color: "#FBBF24", desc: "Digestive and gastrointestinal care" },
+  { name: "Intensive Care Unit", slug: "icu", icon: <FaHandHoldingHeart />, color: "#22D3EE", desc: "Critical care and intensive monitoring" },
+  { name: "Nephrology", slug: "nephrology", icon: <FaUserMd />, color: "#34D399", desc: "Kidney disease and renal care" },
+  { name: "Obstetrics & Gynaecology", slug: "obgyn", icon: <FaBaby />, color: "#F472B6", desc: "Women's health and maternity care" },
+  { name: "Orthopaedics", slug: "orthopaedics", icon: <FaBone />, color: "#FACC15", desc: "Bone, joint and trauma specialists" },
+  { name: "Neonatology & Paediatrics", slug: "neonatology-paediatrics", icon: <FaBaby />, color: "#FDE047", desc: "Comprehensive child and newborn care" },
+  { name: "Paediatric Surgery", slug: "paediatric-surgery", icon: <FaUserMd />, color: "#FB7185", desc: "Specialized surgical care for children" },
+  { name: "Pulmonology", slug: "pulmonology", icon: <FaLungs />, color: "#818CF8", desc: "Respiratory and lung disease treatment" },
+  { name: "Radiology", slug: "radiology", icon: <FaMicroscope />, color: "#C084FC", desc: "Advanced diagnostic imaging services" },
+  { name: "Physical Medicine & Rehabilitation", slug: "rehab", icon: <FaWheelchair />, color: "#4ADE80", desc: "Physiotherapy and rehabilitation services" },
+  { name: "Urology", slug: "urology", icon: <FaProcedures />, color: "#F59E0B", desc: "Urinary tract and urological treatments" },
 ];
 
 // Mapping of department slug to custom image (if any)
@@ -307,7 +310,7 @@ const BREADCRUMB_SCHEMA = {
 const FOOT_LAB_PACKAGES = [
   {
     title: "Foot Lab Package 1", tests: "3 Tests", price: "₹3,000",
-    icon: <FaHeartbeat />, color: "from-rose-500 to-rose-700",
+    icon: <FaShoePrints />, color: "from-rose-500 to-pink-600", accent: "#E11D48",
     features: [
       "Biothesiometer Test",
       "ABI / TBI Doppler Test",
@@ -316,7 +319,7 @@ const FOOT_LAB_PACKAGES = [
   },
   {
     title: "Foot Lab Package 2", tests: "4 Tests", price: "₹5,000",
-    icon: <FaStar />, color: "from-rose-600 to-orange-500",
+    icon: <FaNotesMedical />, color: "from-orange-500 to-amber-600", accent: "#EA580C",
     features: [
       "Biothesiometer Test",
       "ABI / TBI Doppler Test",
@@ -326,7 +329,7 @@ const FOOT_LAB_PACKAGES = [
   },
   {
     title: "Foot Lab Package 3", tests: "7 Tests", price: "₹7,500",
-    icon: <FaMedal />, color: "from-rose-700 to-pink-600",
+    icon: <FaHandHoldingMedical />, color: "from-emerald-500 to-teal-600", accent: "#059669",
     features: [
       "Biothesiometer Test",
       "ABI / TBI Doppler Test",
@@ -340,10 +343,10 @@ const FOOT_LAB_PACKAGES = [
 ];
 
 const MHC_PACKAGES = [
-  { title: "Silver", tests: "40 Tests", price: "₹1,500", icon: <FaHeartbeat />, color: "from-slate-400 to-slate-500", features: ["Blood Grouping & Rh Typing", "RBS (Random Blood Sugar)", "Complete Blood Count", "LDL Cholesterol", "Serum Creatinine", "Total Cholesterol", "Triglycerides", "Urine Complete Analysis", "ECG", "Physician Consultation"] },
-  { title: "Gold", tests: "56 Tests", price: "₹2,750", icon: <FaStar />, color: "from-[#D9B45B] to-[#C9962B]", features: ["FBS", "PPBS", "Blood Urea", "Complete Blood Count", "Liver Function Test", "Lipid Profile", "Serum Creatinine", "TSH", "Urine Complete Analysis", "Chest PA", "ECG", "Physician Consultation"] },
-  { title: "Platinum", tests: "45 Tests", price: "₹4,500", icon: <FaMedal />, color: "from-[#3F68BE] to-[#14357F]", features: ["FBS", "PPBS", "HbA1c", "Liver Function Test", "Lipid Profile", "Renal Function Test", "TSH", "CBC", "Chest PA", "USG Abdomen", "ECG", "ECHO + Reporting"] },
-  { title: "Diamond", tests: "65 Tests", price: "₹7,500", icon: <FaTrophy />, color: "from-[#0F2C6A] to-[#B61B1F]", features: ["FBS", "PPBS", "Blood Grouping & Rh Typing", "CBC", "HbA1c", "Liver Profile", "Lipid Profile", "PSA (Total)", "Renal Function Test", "Serum Uric Acid", "Thyroid Profile (T3, T4, TSH)", "Urine Complete Analysis"] },
+  { title: "Silver", tests: "40 Tests", price: "₹1,500", icon: <FaShieldAlt />, color: "from-slate-500 to-slate-700", accent: "#475569", features: ["Blood Grouping & Rh Typing", "RBS (Random Blood Sugar)", "Complete Blood Count", "LDL Cholesterol", "Serum Creatinine", "Total Cholesterol", "Triglycerides", "Urine Complete Analysis", "ECG", "Physician Consultation"] },
+  { title: "Gold", tests: "56 Tests", price: "₹2,750", icon: <FaCrown />, color: "from-amber-400 to-yellow-600", accent: "#D97706", features: ["FBS", "PPBS", "Blood Urea", "Complete Blood Count", "Liver Function Test", "Lipid Profile", "Serum Creatinine", "TSH", "Urine Complete Analysis", "Chest PA", "ECG", "Physician Consultation"] },
+  { title: "Platinum", tests: "45 Tests", price: "₹4,500", icon: <FaAward />, color: "from-blue-500 to-indigo-600", accent: "#2563EB", features: ["FBS", "PPBS", "HbA1c", "Liver Function Test", "Lipid Profile", "Renal Function Test", "TSH", "CBC", "Chest PA", "USG Abdomen", "ECG", "ECHO + Reporting"] },
+  { title: "Diamond", tests: "65 Tests", price: "₹7,500", icon: <FaGem />, color: "from-cyan-500 to-blue-700", accent: "#0891B2", features: ["FBS", "PPBS", "Blood Grouping & Rh Typing", "CBC", "HbA1c", "Liver Profile", "Lipid Profile", "PSA (Total)", "Renal Function Test", "Serum Uric Acid", "Thyroid Profile (T3, T4, TSH)", "Urine Complete Analysis"] },
 ];
 
 const CANCER_SCREENING_PACKAGES = [
@@ -352,8 +355,9 @@ const CANCER_SCREENING_PACKAGES = [
     tests: "4 Tests",
     price: "₹2,000",
     originalPrice: "₹4,000",
-    icon: <FaHeartbeat />,
-    color: "from-purple-600 to-indigo-700",
+    icon: <FaMale />,
+    color: "from-indigo-500 to-blue-700",
+    accent: "#4F46E5",
     features: [
       "PSA (Prostate-Specific Antigen)",
       "CHEST X-RAY",
@@ -368,8 +372,9 @@ const CANCER_SCREENING_PACKAGES = [
     tests: "5 Tests",
     price: "₹3,500",
     originalPrice: "₹5,500",
-    icon: <FaStar />,
-    color: "from-pink-600 to-rose-700",
+    icon: <FaFemale />,
+    color: "from-pink-500 to-rose-600",
+    accent: "#DB2777",
     features: [
       "CA(125)",
       "PAP SMEAR",
@@ -385,8 +390,9 @@ const CANCER_SCREENING_PACKAGES = [
     tests: "2 Tests",
     price: "₹650",
     originalPrice: "₹1,500",
-    icon: <FaMedal />,
-    color: "from-amber-600 to-orange-700",
+    icon: <FaUserMd />,
+    color: "from-amber-500 to-orange-600",
+    accent: "#D97706",
     features: [
       "UROFLOW",
       "RESIDUAL URINE",
@@ -399,14 +405,39 @@ const CANCER_SCREENING_PACKAGES = [
     tests: "2 Tests",
     price: "₹3,000",
     originalPrice: "₹5,000",
-    icon: <FaTrophy />,
-    color: "from-teal-600 to-cyan-700",
+    icon: <FaLungs />,
+    color: "from-teal-500 to-cyan-600",
+    accent: "#0D9488",
     features: [
       "LDCT (Low-Dose CT)",
       "CO Monitor",
       "For Men & Women",
       "Consultation by Pulmonologist"
     ],
+  },
+];
+
+const HEALTH_PACKAGE_TABS = [
+  {
+    id: "mhc",
+    label: "MHC Packages",
+    icon: <FaStethoscope className="text-sm shrink-0" />,
+    activeClass: "bg-gradient-to-r from-[#B61B1F] to-[#7A1216] text-white shadow-lg",
+    idleClass: "text-slate-600 hover:text-[#B61B1F]",
+  },
+  {
+    id: "footlab",
+    label: "Foot Lab Packages",
+    icon: <FaShoePrints className="text-sm shrink-0" />,
+    activeClass: "bg-gradient-to-r from-rose-600 to-orange-500 text-white shadow-lg",
+    idleClass: "text-slate-600 hover:text-rose-600",
+  },
+  {
+    id: "cancerscreening",
+    label: "Cancer Screening",
+    icon: <FaRibbon className="text-sm shrink-0" />,
+    activeClass: "bg-gradient-to-r from-purple-600 to-indigo-700 text-white shadow-lg",
+    idleClass: "text-slate-600 hover:text-purple-600",
   },
 ];
 
@@ -437,33 +468,18 @@ function HomeHealthPackagesSection({ navigate }) {
 
           {/* Tab switcher: full-width pill on mobile, inline on desktop */}
           <div className="mt-5 flex w-full flex-wrap sm:flex-nowrap rounded-2xl bg-white p-1 shadow-md border border-slate-200 sm:mt-8 sm:inline-flex sm:w-auto sm:p-1.5">
-            <button
-              onClick={() => setActiveTab("mhc")}
-              className={`flex-1 rounded-xl px-3 py-2 text-xs font-bold transition-all duration-300 sm:flex-none sm:px-6 sm:py-2.5 sm:text-sm ${activeTab === "mhc"
-                  ? "bg-gradient-to-r from-[#B61B1F] to-[#7A1216] text-white shadow-lg"
-                  : "text-slate-500 hover:text-[#B61B1F]"
+            {HEALTH_PACKAGE_TABS.map((tab) => (
+              <button
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
+                className={`flex flex-1 items-center justify-center gap-2 rounded-xl px-3 py-2 text-xs font-bold transition-all duration-300 sm:flex-none sm:px-6 sm:py-2.5 sm:text-sm ${
+                  activeTab === tab.id ? tab.activeClass : tab.idleClass
                 }`}
-            >
-              MHC Packages
-            </button>
-            <button
-              onClick={() => setActiveTab("footlab")}
-              className={`flex-1 rounded-xl px-3 py-2 text-xs font-bold transition-all duration-300 sm:flex-none sm:px-6 sm:py-2.5 sm:text-sm ${activeTab === "footlab"
-                  ? "bg-gradient-to-r from-rose-600 to-orange-500 text-white shadow-lg"
-                  : "text-slate-500 hover:text-rose-600"
-                }`}
-            >
-              Foot Lab Packages
-            </button>
-            <button
-              onClick={() => setActiveTab("cancerscreening")}
-              className={`flex-1 rounded-xl px-3 py-2 text-xs font-bold transition-all duration-300 sm:flex-none sm:px-6 sm:py-2.5 sm:text-sm ${activeTab === "cancerscreening"
-                  ? "bg-gradient-to-r from-purple-600 to-indigo-700 text-white shadow-lg"
-                  : "text-slate-500 hover:text-purple-600"
-                }`}
-            >
-              Cancer Screening
-            </button>
+              >
+                {tab.icon}
+                <span>{tab.label}</span>
+              </button>
+            ))}
           </div>
         </div>
 
@@ -479,11 +495,18 @@ function HomeHealthPackagesSection({ navigate }) {
               <div
                 key={i}
                 onClick={() => navigate("/facilities/mhc")}
-                className="snap-center shrink-0 w-[80vw] max-w-[300px] flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md cursor-pointer active:scale-[0.98] transition-transform"
+                className="snap-center shrink-0 w-[80vw] max-w-[300px] flex flex-col overflow-hidden rounded-2xl border shadow-md cursor-pointer active:scale-[0.98] transition-transform"
+                style={{
+                  background: `linear-gradient(180deg, ${pkg.accent}12 0%, #FFFFFF 38%)`,
+                  borderColor: `${pkg.accent}35`,
+                }}
               >
                 <div className={`h-1.5 w-full bg-gradient-to-r ${pkg.color}`} />
-                <div className="p-4 flex items-center gap-3 border-b border-slate-100">
-                  <div className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-r ${pkg.color} text-sm text-white shadow`}>
+                <div className="p-4 flex items-center gap-3 border-b" style={{ borderColor: `${pkg.accent}1A` }}>
+                  <div
+                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${pkg.color} text-base text-white`}
+                    style={{ boxShadow: `0 8px 18px -6px ${pkg.accent}75` }}
+                  >
                     {pkg.icon}
                   </div>
                   <div className="min-w-0 flex-1">
@@ -492,23 +515,33 @@ function HomeHealthPackagesSection({ navigate }) {
                       {pkg.originalPrice && (
                         <span className="text-slate-400 line-through text-xs font-medium">{pkg.originalPrice}</span>
                       )}
-                      <span className="text-[#B61B1F] font-extrabold text-sm">{pkg.price}</span>
+                      <span className="font-extrabold text-sm" style={{ color: pkg.accent }}>{pkg.price}</span>
                     </div>
                   </div>
-                  <span className="shrink-0 rounded-full bg-[#FDECEC] px-2 py-0.5 text-[10px] font-bold text-slate-600">{pkg.tests}</span>
+                  <span
+                    className="shrink-0 rounded-full px-2.5 py-0.5 text-[10px] font-bold"
+                    style={{ background: `${pkg.accent}18`, color: pkg.accent, border: `1px solid ${pkg.accent}30` }}
+                  >
+                    {pkg.tests}
+                  </span>
                 </div>
                 <ul className="px-4 py-3 space-y-1.5 flex-1">
                   {pkg.features.map((feature, idx) => (
                     <li key={idx} className="flex items-start gap-2 text-[11px] text-slate-700">
-                      <span className="mt-0.5 flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full bg-[#EAF0FB] text-[#0F2C6A]">
+                      <span
+                        className="mt-0.5 flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full"
+                        style={{ background: `${pkg.accent}1C`, color: pkg.accent }}
+                      >
                         <FaCheckCircle className="text-[8px]" />
                       </span>
                       <span>{feature}</span>
                     </li>
                   ))}
                 </ul>
-                <div className="p-3 border-t border-slate-100">
-                  <button className="btn-wine w-full rounded-xl py-2.5 text-xs font-bold text-white shadow active:opacity-80">
+                <div className="p-3 border-t" style={{ borderColor: `${pkg.accent}1A` }}>
+                  <button
+                    className={`w-full rounded-xl bg-gradient-to-r ${pkg.color} py-2.5 text-xs font-bold text-white shadow active:opacity-80`}
+                  >
                     Book Appointment
                   </button>
                 </div>
@@ -532,35 +565,53 @@ function HomeHealthPackagesSection({ navigate }) {
                 whileHover={{ y: -10 }}
                 transition={{ duration: 0.45, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] }}
                 onClick={() => navigate("/facilities/mhc")}
-                className="group flex cursor-pointer flex-col overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white p-5 shadow-[0_25px_65px_-28px_rgba(15,23,42,0.25)] transition-all duration-400 hover:border-[#F3AEAE] hover:shadow-[0_35px_90px_-24px_rgba(182,27,31,0.32)] sm:rounded-[1.75rem] sm:p-7"
+                className="group flex cursor-pointer flex-col overflow-hidden rounded-[1.5rem] border p-5 transition-all duration-400 sm:rounded-[1.75rem] sm:p-7"
+                style={{
+                  background: `linear-gradient(180deg, ${pkg.accent}12 0%, #FFFFFF 36%)`,
+                  borderColor: `${pkg.accent}35`,
+                  boxShadow: `0 22px 55px -28px ${pkg.accent}55`,
+                }}
               >
-                <div className={`h-1 w-full rounded-full bg-gradient-to-r ${pkg.color}`} />
+                <div className={`h-1.5 w-full rounded-full bg-gradient-to-r ${pkg.color}`} />
                 <div className="mt-5 flex items-center justify-between gap-2 sm:mt-6">
-                  <div className={`flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-r ${pkg.color} text-base text-white shadow-lg sm:h-12 sm:w-12 sm:text-lg`}>
+                  <div
+                    className={`flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br ${pkg.color} text-lg text-white transition-transform duration-300 group-hover:scale-110 sm:h-12 sm:w-12 sm:text-xl`}
+                    style={{ boxShadow: `0 10px 24px -6px ${pkg.accent}75` }}
+                  >
                     {pkg.icon}
                   </div>
-                  <span className="rounded-full bg-[#FDECEC] px-2.5 py-1 text-xs font-bold text-slate-600">{pkg.tests}</span>
+                  <span
+                    className="rounded-full px-3 py-1 text-xs font-bold"
+                    style={{ background: `${pkg.accent}18`, color: pkg.accent, border: `1px solid ${pkg.accent}30` }}
+                  >
+                    {pkg.tests}
+                  </span>
                 </div>
                 <div className="mt-4 sm:mt-5">
-                  <h3 className="font-display text-xl font-bold text-ink transition-colors group-hover:text-[#B61B1F] sm:text-2xl">{pkg.title}</h3>
+                  <h3 className="font-display text-xl font-bold text-ink transition-colors sm:text-2xl">{pkg.title}</h3>
                   <div className="mt-1.5 flex items-center gap-2">
                     {pkg.originalPrice && (
                       <span className="text-slate-400 line-through text-base font-semibold">{pkg.originalPrice}</span>
                     )}
-                    <span className="font-display text-xl font-extrabold text-[#B61B1F] sm:text-2xl">{pkg.price}</span>
+                    <span className="font-display text-xl font-extrabold sm:text-2xl" style={{ color: pkg.accent }}>{pkg.price}</span>
                   </div>
                 </div>
                 <ul className="scrollbar-thin scrollbar-thumb-rose-200 scrollbar-track-transparent mt-5 max-h-44 flex-1 space-y-2 overflow-y-auto pr-2 sm:mt-6 sm:max-h-48">
                   {pkg.features.map((feature, idx) => (
                     <li key={idx} className="flex items-start gap-2 text-xs text-slate-700">
-                      <span className="mt-0.5 flex h-4 w-4 min-h-4 min-w-4 items-center justify-center rounded-full bg-[#EAF0FB] text-[#0F2C6A]">
+                      <span
+                        className="mt-0.5 flex h-4 w-4 min-h-4 min-w-4 items-center justify-center rounded-full"
+                        style={{ background: `${pkg.accent}1C`, color: pkg.accent }}
+                      >
                         <FaCheckCircle className="text-[10px]" />
                       </span>
                       <span>{feature}</span>
                     </li>
                   ))}
                 </ul>
-                <button className="btn-wine mt-6 w-full rounded-xl py-3 text-sm font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl sm:mt-8">
+                <button
+                  className={`mt-6 w-full rounded-xl bg-gradient-to-r ${pkg.color} py-3 text-sm font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl sm:mt-8`}
+                >
                   Book Appointment
                 </button>
               </motion.div>
@@ -631,6 +682,7 @@ export default function Home() {
 
   const [specPage, setSpecPage] = useState(0);
   const [hovered, setHovered] = useState(null);
+  const [hoveredFacility, setHoveredFacility] = useState(null);
   const totalPages = Math.ceil(DEPARTMENTS.length / PAGE_SIZE);
   const currentDepts = DEPARTMENTS.slice(specPage * PAGE_SIZE, specPage * PAGE_SIZE + PAGE_SIZE);
 
@@ -932,37 +984,43 @@ export default function Home() {
                 >
                   <Link
                     to={`/departments/${dept.slug}`}
-                    className="group relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-6 backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 hover:border-white/25 sm:p-8"
+                    className="group relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border p-6 backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 sm:p-8"
                     style={{
+                      background: `linear-gradient(145deg, ${dept.color}0A 0%, rgba(255,255,255,0.025) 55%)`,
+                      borderColor: hovered === dept.slug ? `${dept.color}70` : `${dept.color}24`,
                       boxShadow:
                         hovered === dept.slug
-                          ? `0 24px 48px -12px ${dept.color}35, 0 0 0 1px ${dept.color}50`
+                          ? `0 20px 42px -12px ${dept.color}35, 0 0 0 1px ${dept.color}55`
                           : "none",
                     }}
                   >
-                    {/* Top ambient glow on hover */}
+                    {/* Top ambient glow */}
                     <div
-                      className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-40"
+                      className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full opacity-10 blur-2xl transition-all duration-500 group-hover:scale-110 group-hover:opacity-35"
                       style={{ background: dept.color }}
                     />
 
                     <div className="relative z-10 flex h-full flex-col">
                       <div className="mb-6 flex items-center justify-between">
                         <div
-                          className="flex items-center justify-center rounded-2xl text-xl transition-transform duration-500 group-hover:scale-110"
+                          className="flex items-center justify-center rounded-2xl text-xl transition-all duration-500 group-hover:scale-110"
                           style={{
-                            background: `${dept.color}18`,
+                            background: `${dept.color}1E`,
+                            border: `1px solid ${dept.color}40`,
                             color: dept.color,
                             width: "2.75rem",
                             height: "2.75rem",
-                            boxShadow: hovered === dept.slug ? `0 0 24px ${dept.color}40` : "none",
+                            boxShadow:
+                              hovered === dept.slug
+                                ? `0 0 22px ${dept.color}45`
+                                : `0 0 12px ${dept.color}1A`,
                           }}
                         >
                           {dept.icon}
                         </div>
                         <div
                           className="flex h-8 w-8 -translate-x-2 items-center justify-center rounded-full opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
-                          style={{ background: `${dept.color}20`, color: dept.color }}
+                          style={{ background: `${dept.color}28`, color: dept.color }}
                         >
                           <FaArrowRight className="text-xs" />
                         </div>
@@ -975,15 +1033,19 @@ export default function Home() {
                         >
                           {dept.name}
                         </h3>
-                        <p className="text-sm leading-relaxed text-slate-400 transition-colors duration-300 group-hover:text-slate-300">
+                        <p className="text-sm leading-relaxed text-slate-300/80 transition-colors duration-300 group-hover:text-slate-200">
                           {dept.desc}
                         </p>
                       </div>
 
-                      <div className="mt-auto flex items-center justify-between border-t border-white/5 pt-4">
+                      <div className="mt-auto flex items-center justify-between border-t border-white/10 pt-4">
                         <span
-                          className="rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest"
-                          style={{ background: `${dept.color}18`, color: dept.color }}
+                          className="rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest transition-all duration-300"
+                          style={{
+                            background: `${dept.color}24`,
+                            border: `1px solid ${dept.color}45`,
+                            color: dept.color,
+                          }}
                         >
                           View Department
                         </span>
@@ -1147,13 +1209,13 @@ export default function Home() {
               You need for complete care — under one roof
             </p>
           </motion.div>
-          <div className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-6">
             {[
-              { icon: <FaAmbulance />, title: "24/7 Ambulance", desc: "Fleet of fully-equipped incubator and D Level ambulance with trained paramedics available round the clock", link: "/facilities/ambulance", color: "from-[#B61B1F] to-[#7A1216]" },
-              { icon: <FaFlask />, title: "Blood Bank", desc: "NABH-accredited blood bank with all blood groups and modern storage infrastructure.", link: "/facilities/blood-bank", color: "from-[#D65A5A] to-[#B61B1F]" },
-              { icon: <FaBed />, title: "Rooms", desc: "Private, semi-private and general wards equipped with modern amenities for comfort.", link: "/facilities/rooms", color: "from-[#D9B45B] to-[#A87A1E]" },
-              { icon: <FaSyringe />, title: "Pharmacy", desc: "In-house 24/7 pharmacy stocked with all medications and medical supplies.", link: "/facilities/pharmacy", color: "from-[#1D469E] to-[#14357F]" },
-              { icon: <FaShieldAlt />, title: "Insurance & Cashless", desc: "Empaneled with major insurance providers and TPAs for seamless cashless hospitalization.", link: "/facilities/insurance", color: "from-[#0F2C6A] to-[#1D469E]" },
+              { icon: <FaAmbulance />, title: "24/7 Ambulance", desc: "Fleet of fully-equipped incubator and D Level ambulance with trained paramedics available round the clock", link: "/facilities/ambulance", accent: "#FB7185", gridClass: "lg:col-span-2" },
+              { icon: <FaTint />, title: "Blood Bank", desc: "NABH-accredited blood bank with all blood groups and modern storage infrastructure.", link: "/facilities/blood-bank", accent: "#F43F5E", gridClass: "lg:col-span-2" },
+              { icon: <FaBed />, title: "Rooms", desc: "Private, semi-private and general wards equipped with modern amenities for comfort.", link: "/facilities/rooms", accent: "#FBBF24", gridClass: "lg:col-span-2" },
+              { icon: <FaPills />, title: "Pharmacy", desc: "In-house 24/7 pharmacy stocked with all medications and medical supplies.", link: "/facilities/pharmacy", accent: "#34D399", gridClass: "lg:col-span-2 lg:col-start-2" },
+              { icon: <FaShieldAlt />, title: "Insurance & Cashless", desc: "Empaneled with major insurance providers and TPAs for seamless cashless hospitalization.", link: "/facilities/insurance", accent: "#38BDF8", gridClass: "sm:col-span-2 sm:max-w-[calc(50%-0.75rem)] sm:mx-auto lg:max-w-none lg:mx-0 lg:col-span-2 lg:col-start-4" },
             ].map((f, i) => (
               <motion.div
                 key={i}
@@ -1161,16 +1223,52 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.07 }}
-                className="group relative overflow-hidden rounded-[1.25rem] border border-white/10 bg-white/[0.04] p-6 backdrop-blur-xl transition-all duration-400 hover:-translate-y-2 hover:border-white/20 sm:rounded-[1.75rem] sm:p-8"
+                onMouseEnter={() => setHoveredFacility(i)}
+                onMouseLeave={() => setHoveredFacility(null)}
+                className={`group relative flex h-full flex-col overflow-hidden rounded-[1.25rem] border p-6 backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 sm:rounded-[1.75rem] sm:p-8 ${f.gridClass}`}
+                style={{
+                  background: `linear-gradient(145deg, ${f.accent}08 0%, rgba(255,255,255,0.025) 60%)`,
+                  borderColor: hoveredFacility === i ? `${f.accent}70` : `${f.accent}24`,
+                  boxShadow:
+                    hoveredFacility === i
+                      ? `0 20px 42px -12px ${f.accent}35, 0 0 0 1px ${f.accent}55`
+                      : "none",
+                }}
               >
-                <div className={`absolute right-0 top-0 h-40 w-40 rounded-bl-full bg-gradient-to-br ${f.color} opacity-0 transition-opacity duration-500 group-hover:opacity-15`} />
-                <div className={`mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br ${f.color} text-lg text-white shadow-lg transition-transform duration-400 group-hover:scale-110 group-hover:rotate-3 sm:mb-6 sm:h-14 sm:w-14 sm:text-xl`}>
+                <div
+                  className="pointer-events-none absolute left-0 top-0 h-[2px] w-0 transition-all duration-500 group-hover:w-full"
+                  style={{ background: `linear-gradient(90deg, ${f.accent}, transparent)` }}
+                />
+                <div
+                  className="pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full opacity-0 blur-2xl transition-all duration-500 group-hover:scale-110 group-hover:opacity-35"
+                  style={{ background: f.accent }}
+                />
+                <div
+                  className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl text-lg transition-all duration-500 group-hover:scale-110 group-hover:rotate-3 sm:mb-6 sm:h-14 sm:w-14 sm:text-xl"
+                  style={{
+                    background: hoveredFacility === i ? `${f.accent}26` : `${f.accent}1A`,
+                    border: `1px solid ${hoveredFacility === i ? `${f.accent}60` : `${f.accent}38`}`,
+                    color: f.accent,
+                    boxShadow: hoveredFacility === i ? `0 0 22px ${f.accent}45` : "none",
+                  }}
+                >
                   {f.icon}
                 </div>
-                <h3 className="font-display mb-2.5 text-lg font-bold text-white sm:mb-3 sm:text-xl">{f.title}</h3>
-                <p className="mb-5 text-sm leading-relaxed text-slate-400 sm:mb-6">{f.desc}</p>
-                <Link to={f.link} className="flex items-center gap-2 text-sm font-bold text-[#F3AEAE] transition-all group-hover:gap-3">
-                  Learn More <FaArrowRight className="text-xs" />
+                <h3
+                  className="font-display mb-2.5 text-lg font-bold text-white transition-colors duration-300 sm:mb-3 sm:text-xl"
+                  style={{ color: hoveredFacility === i ? f.accent : undefined }}
+                >
+                  {f.title}
+                </h3>
+                <p className="mb-5 text-sm leading-relaxed text-slate-300/80 transition-colors duration-300 group-hover:text-slate-200 sm:mb-6">
+                  {f.desc}
+                </p>
+                <Link
+                  to={f.link}
+                  className="mt-auto flex items-center gap-2 text-sm font-semibold transition-all duration-300 group-hover:gap-3"
+                  style={{ color: f.accent }}
+                >
+                  Learn More <FaArrowRight className="text-xs transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
               </motion.div>
             ))}

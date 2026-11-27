@@ -35,32 +35,11 @@
     "image": "assets/Final/DR.  M.SATHISH KUMAR .jpg"
   },
   {
-    "id": 6,
-    "name": "Dr. Elavarsan",
-    "speciality": "Cardiothoracic Surgery",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
     "id": 7,
     "name": "Dr. Pradeep Raja S",
     "speciality": "Dental & Facio Maxillary",
     "gender": "Male",
     "image": "assets/Final/DR. PRADEEP RAJA.jpg"
-  },
-  {
-    "id": 8,
-    "name": "Dr. Manasa V Prabhu",
-    "speciality": "Dental & Facio Maxillary",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 9,
-    "name": "Dr. Manveen Kaur",
-    "speciality": "Dermatology",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg"
   },
   {
     "id": 10,
@@ -75,13 +54,6 @@
     "speciality": "ENT",
     "gender": "Male",
     "image": "assets/Final/DR. V. VENKATRAMAN.jpg"
-  },
-  {
-    "id": 12,
-    "name": "Dr. Venkatesh",
-    "speciality": "General Medicine & Diabetology",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
   },
   {
     "id": 13,
@@ -112,13 +84,6 @@
     "image": "assets/Final/DR.PONNI SUNDER.jpg"
   },
   {
-    "id": 17,
-    "name": "Dr. Malathy",
-    "speciality": "Obstetrics & Gynaecology",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
     "id": 18,
     "name": "Dr. K. Kokila",
     "speciality": "Obstetrics & Gynaecology",
@@ -147,38 +112,10 @@
     "image": "assets/Final/Dummydoctor.jpg"
   },
   {
-    "id": 22,
-    "name": "Dr. Prema Nalligounder",
-    "speciality": "Obstetrics & Gynaecology",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 23,
-    "name": "Dr. Uthra Priyadharshini",
-    "speciality": "Obstetrics & Gynaecology",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 24,
-    "name": "Dr. Kavitha",
-    "speciality": "Obstetrics & Gynaecology",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
     "id": 25,
     "name": "Dr. Raja",
     "speciality": "Medical Gastroenterology",
     "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 26,
-    "name": "Dr. Banumathi",
-    "speciality": "Microbiology",
-    "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg"
   },
   {
@@ -217,29 +154,8 @@
     "image": "assets/Final/DR Ramkumar.jpeg"
   },
   {
-    "id": 32,
-    "name": "Dr. C.J. Selvakumar",
-    "speciality": "Neurology",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
     "id": 33,
     "name": "Dr. Manivannan",
-    "speciality": "Oncology",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 34,
-    "name": "Dr. Balamurugan",
-    "speciality": "Oncology",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 35,
-    "name": "Dr. Prabagaran",
     "speciality": "Oncology",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
@@ -252,40 +168,13 @@
     "image": "assets/Final/DR. K.VINODH.jpg"
   },
   {
-    "id": 37,
-    "name": "Dr. N. Balasubramanian",
-    "speciality": "Orthopaedics",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 38,
-    "name": "Dr. Jeff Walter",
-    "speciality": "Orthopaedics",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
     "id": 39,
     "name": "Dr. R. Jayakumar",
     "speciality": "Orthopaedics",
     "gender": "Male",
     "image": "assets/Final/DR.R. JAYAKUMAR.jpg"
   },
-  {
-    "id": 40,
-    "name": "Dr. R.P. Dharmendra",
-    "speciality": "Paediatrics & Neonatal Surgery",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 41,
-    "name": "Dr. V. Shanmugapriya",
-    "speciality": "Paediatrics & Neonatology",
-    "gender": "Female",
-    "image": "assets/Final/DR. V. SHANUMGAPRIYA.jpg"
-  },
+  
   {
     "id": 42,
     "name": "Dr. P. Senthil Kumar",
@@ -294,6 +183,14 @@
     "image": "assets/Final/DR. P. SENTHILKUMAR.jpg"
   },
   {
+    "id": 41,
+    "name": "Dr. V. Shanmugapriya",
+    "speciality": "Paediatrics & Neonatology",
+    "gender": "Female",
+    "image": "assets/Final/DR. V. SHANUMGAPRIYA.jpg"
+  },
+  
+  {
     "id": 43,
     "name": "Dr. Sathyan V.K",
     "speciality": "Paediatrics & Neonatology",
@@ -301,23 +198,9 @@
     "image": "assets/Final/Dummydoctor.jpg"
   },
   {
-    "id": 44,
-    "name": "Dr. Karpgam Janarathanan",
-    "speciality": "Pathology",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 45,
-    "name": "Dr. Radhakrishnan",
-    "speciality": "Plastic Surgery",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 46,
-    "name": "Dr. Senthilkumar",
-    "speciality": "Plastic Surgery",
+    "id": 40,
+    "name": "Dr. R.P. Dharmendra",
+    "speciality": "Paediatrics & Neonatal Surgery",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
   },
@@ -335,13 +218,7 @@
     "gender": "Male",
     "image": "assets/Final/DR. K.SRIKANTH.jpg"
   },
-  {
-    "id": 49,
-    "name": "Dr. S. Nagarajan",
-    "speciality": "Pulmonology",
-    "gender": "Male",
-    "image": "assets/Final/DR. S. NAGARAJAN.jpg"
-  },
+  
   {
     "id": 50,
     "name": "Dr. V. Nandagopal",
@@ -350,18 +227,11 @@
     "image": "assets/Final/Dr. Nandagopal.png"
   },
   {
-    "id": 51,
-    "name": "Dr. Vinod Balaji K",
-    "speciality": "Psychiatry",
+    "id": 49,
+    "name": "Dr. S. Nagarajan",
+    "speciality": "Pulmonology",
     "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 52,
-    "name": "Dr. Rajakumar",
-    "speciality": "Psychiatry",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
+    "image": "assets/Final/DR. S. NAGARAJAN.jpg"
   },
   {
     "id": 53,
@@ -416,20 +286,6 @@
     "id": 60,
     "name": "Dr. N. Sivasankaran",
     "speciality": "Urology",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 61,
-    "name": "Dr. Prakash Ramamoorthy",
-    "speciality": "Vascular Surgery",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
-  },
-  {
-    "id": 62,
-    "name": "Dr. Ganesan",
-    "speciality": "Vascular Surgery",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
   }

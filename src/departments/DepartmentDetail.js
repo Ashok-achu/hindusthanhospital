@@ -290,7 +290,7 @@ function SimpleList({ items }) {
 
 /* Compact doctor / consultant card for the "Meet Our Specialists"
    grid — photo, name, designation, a one-line bio and a book link. */
-function DoctorGridCard({ person, index, tag }) {
+function DoctorGridCard({ person, index, tag, departmentName }) {
   return (
     <div
       className="group bg-white rounded-xl shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 overflow-hidden dept-fade-in"
@@ -317,6 +317,7 @@ function DoctorGridCard({ person, index, tag }) {
         )}
         <Link
           to={APPOINTMENT_LINK}
+          state={{ doctorName: person.name, speciality: departmentName }}
           className="mt-3 inline-block text-xs font-semibold text-white bg-[#0E3B39] px-4 py-1.5 rounded-full hover:bg-[#0a2b2a] transition"
         >
           Book Appointment
@@ -677,7 +678,7 @@ export default function DepartmentDetail() {
                 </div>
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
                   {visibleDoctors.map((doc, i) => (
-                    <DoctorGridCard key={i} person={doc} index={i} tag={doc.tag} />
+                    <DoctorGridCard key={i} person={doc} index={i} tag={doc.tag} departmentName={department.name} />
                   ))}
                 </div>
               </section>

@@ -24,6 +24,18 @@ const resolveImage = (path) => {
   return path;
 };
 
+// Overall "All Specialities" display order: Full Time -> Regular OP -> Visiting -> Part Time
+const ALL_SPECIALITIES_ORDER = [
+    // 1. FULL TIME
+    4, 5, 1, 2, 14, 15, 36, 41, 42, 44, 11, 31, 32, 58, 59, 60, 27, 53, 16, 17, 18, 19, 25, 10, 47, 48, 49, 50,
+    // 2. REGULAR OP
+    54, 55, 56, 57, 3, 13, 43, 28, 20, 21, 22, 23, 24, 40,
+    // 3. VISITING
+    37, 38, 51, 52, 7, 45, 46, 33, 34, 35,
+    // 4. PART TIME
+    39, 29, 30,
+];
+
 export default function Healthcare() {
     const navigate = useNavigate();
 
@@ -42,13 +54,24 @@ export default function Healthcare() {
         }));
     }, []);
 
+    const allSpecialitiesDoctors = useMemo(() => {
+        const orderIndex = new Map(ALL_SPECIALITIES_ORDER.map((id, idx) => [id, idx]));
+        return [...doctors].sort((a, b) => {
+            const indexA = orderIndex.has(a.id) ? orderIndex.get(a.id) : Number.MAX_SAFE_INTEGER;
+            const indexB = orderIndex.has(b.id) ? orderIndex.get(b.id) : Number.MAX_SAFE_INTEGER;
+            return indexA - indexB;
+        });
+    }, [doctors]);
+
     // ⭐ AUTO SPECIALITY DROPDOWN
     const specialities = [
         ...new Set(doctors.map(doc => doc.speciality))
     ];
 
+    const activeDoctorList = filters.speciality === "" ? allSpecialitiesDoctors : doctors;
+
     // ⭐ FILTER SEARCH
-    const filteredDoctors = doctors.filter(d => {
+    const filteredDoctors = activeDoctorList.filter(d => {
         return (
             d.name.toLowerCase().includes(filters.name.toLowerCase()) &&
             (filters.speciality === "" || d.speciality === filters.speciality) &&
