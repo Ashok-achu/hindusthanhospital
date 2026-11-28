@@ -1,17 +1,34 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import appointmentHero from "../assets/bannerimage/appointment.png";
+import { getDepartmentOptions, resolveAppointmentPrefill } from "../utils/appointmentPrefill";
 
 export default function Appointment() {
+  const location = useLocation();
+  const initialPrefill = resolveAppointmentPrefill(location.state);
 
   const [form, setForm] = useState({
     name: "",
     phone: "",
-    department: "",
-    doctor: "",
+    department: initialPrefill.department,
+    doctor: initialPrefill.doctor,
     date: "",
     message: ""
   });
+
+  useEffect(() => {
+    const { doctor, department } = resolveAppointmentPrefill(location.state);
+    if (doctor || department) {
+      setForm((prev) => ({
+        ...prev,
+        ...(department ? { department } : {}),
+        ...(doctor ? { doctor } : {}),
+      }));
+    }
+  }, [location.state]);
+
+  const departmentOptions = getDepartmentOptions(form.department);
 
   const [success, setSuccess] = useState(false);
 
@@ -131,32 +148,11 @@ Message : ${form.message}
             className="w-full border rounded-xl p-3 sm:p-4"
           >
             <option value="">Select Department</option>
-            <option>Anaesthesiology</option>
-            <option>Cardiology</option>
-            <option>Dermatology</option>
-            <option>Dentistry</option>
-            <option>Diabetology</option>
-            <option>Emergency Care</option>
-            <option>ENT</option>
-            <option>General Medicine</option>
-            <option>General Surgery</option>
-            <option>Gastroenterology</option>
-            <option>Internal Medicine</option>
-            <option>ICU</option>
-            <option>Neonatology</option>
-            <option>Neuro &amp; Vascular Surgery</option>
-            <option>Nephrology</option>
-            <option>Obstetrics &amp; Gynaecology</option>
-            <option>Orthopaedics</option>
-            <option>Rehabilitation</option>
-            <option>Paediatrics</option>
-            <option>Paediatric Surgery</option>
-            <option>Psychiatry</option>
-            <option>Plastic Surgery</option>
-            <option>Pulmonology</option>
-            <option>Radiology</option>
-            <option>Surgical Oncology</option>
-            <option>Urology</option>
+            {departmentOptions.map((dept) => (
+              <option key={dept} value={dept}>
+                {dept}
+              </option>
+            ))}
           </select>
 
           {/* DOCTOR */}

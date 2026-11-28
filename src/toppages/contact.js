@@ -1,19 +1,14 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import emailjs from "@emailjs/browser";
 import mapImg from "../assets/hospital.jpg";
-
-const DEPARTMENTS = [
-  "Anaesthesiology", "Cardiology", "Dermatology", "Dentistry", "Diabetology",
-  "Emergency Care", "ENT", "General Medicine", "General Surgery", "Gastroenterology",
-  "Internal Medicine", "ICU", "Neonatology", "Neuro & Vascular Surgery", "Nephrology",
-  "Obstetrics & Gynaecology", "Orthopaedics", "Rehabilitation", "Paediatrics",
-  "Paediatric Surgery", "Psychiatry", "Plastic Surgery", "Pulmonology", "Radiology",
-  "Surgical Oncology", "Urology"
-];
+import { getDepartmentOptions, resolveAppointmentPrefill } from "../utils/appointmentPrefill";
 
 export default function Contact() {
+  const location = useLocation();
+  const initialPrefill = resolveAppointmentPrefill(location.state);
 
   const [form, setForm] = useState({
     name: "",
@@ -21,11 +16,24 @@ export default function Contact() {
     phone: "",
     age: "",
     gender: "",
-    department: "",
-    doctor: "",
+    department: initialPrefill.department,
+    doctor: initialPrefill.doctor,
     date: "",
     message: "",
   });
+
+  useEffect(() => {
+    const { doctor, department } = resolveAppointmentPrefill(location.state);
+    if (doctor || department) {
+      setForm((prev) => ({
+        ...prev,
+        ...(department ? { department } : {}),
+        ...(doctor ? { doctor } : {}),
+      }));
+    }
+  }, [location.state]);
+
+  const departmentOptions = getDepartmentOptions(form.department);
 
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
@@ -225,7 +233,7 @@ Symptoms / Message: ${form.message || "None"}
                   className="w-full border border-gray-200 bg-slate-50 p-3 rounded-xl focus:bg-white focus:ring-2 focus:ring-blue-600 focus:outline-none text-sm"
                 >
                   <option value="">Select Department</option>
-                  {DEPARTMENTS.map((dept) => (
+                  {departmentOptions.map((dept) => (
                     <option key={dept} value={dept}>{dept}</option>
                   ))}
                 </select>
