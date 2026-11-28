@@ -55,17 +55,6 @@
     "type": "full-time"
   },
   {
-    "id": 49,
-    "name": "Dr. Jayakumar",
-    "fullName": "Dr. Jayakumar",
-    "qualification": "",
-    "speciality": "ORTHOPEDICS",
-    "department": "ORTHOPEDICS",
-    "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "part-time"
-  },
-  {
     "id": 18,
     "name": "Dr. Ramkumar",
     "fullName": "Dr. Ramkumar",
@@ -201,61 +190,6 @@
     "id": 55,
     "name": "Dr. Geetha Rani",
     "fullName": "Dr. S. Geetha Rani",
-    "qualification": "",
-    "speciality": "OBSTETRICS AND GYNAECOLOGY",
-    "department": "OBSTETRICS AND GYNAECOLOGY",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "regular-op"
-  },
-  {
-    "id": 54,
-    "name": "Dr. Malathy",
-    "fullName": "Dr. Malathy",
-    "qualification": "",
-    "speciality": "OBSTETRICS AND GYNAECOLOGY",
-    "department": "OBSTETRICS AND GYNAECOLOGY",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "full-time"
-  },
-  {
-    "id": 56,
-    "name": "Dr. Kiruthika Selvanayaki",
-    "fullName": "Dr. Kiruthika Selvanayaki",
-    "qualification": "",
-    "speciality": "OBSTETRICS AND GYNAECOLOGY",
-    "department": "OBSTETRICS AND GYNAECOLOGY",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "regular-op"
-  },
-  {
-    "id": 57,
-    "name": "Dr. Prema Nalligounder",
-    "fullName": "Dr. Prema Nalligounder",
-    "qualification": "",
-    "speciality": "OBSTETRICS AND GYNAECOLOGY",
-    "department": "OBSTETRICS AND GYNAECOLOGY",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "regular-op"
-  },
-  {
-    "id": 58,
-    "name": "Dr. Uthra Priyadharshini",
-    "fullName": "Dr. Uthra Priyadharshini",
-    "qualification": "",
-    "speciality": "OBSTETRICS AND GYNAECOLOGY",
-    "department": "OBSTETRICS AND GYNAECOLOGY",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "regular-op"
-  },
-  {
-    "id": 59,
-    "name": "Dr. Kavitha",
-    "fullName": "Dr. Kavitha",
     "qualification": "",
     "speciality": "OBSTETRICS AND GYNAECOLOGY",
     "department": "OBSTETRICS AND GYNAECOLOGY",
