@@ -26,7 +26,7 @@ const resolveImage = (path) => {
   return path;
 };
 
-// Exact canonical list order of departments requested
+// Canonical sequence of all departments - every department has its own distinct heading
 const EXACT_DEPARTMENT_ORDER = [
   "PULMONOLOGY",
   "ORTHOPEDICS",
@@ -40,7 +40,22 @@ const EXACT_DEPARTMENT_ORDER = [
   "OBSTETRICS AND GYNAECOLOGY",
   "PAEDIATRICS",
   "UROLOGY & KIDNEY TRANSPLANT SURGERY",
-  "NEPHROLOGY & KIDNEY TRANSPLANTATION"
+  "NEPHROLOGY & KIDNEY TRANSPLANTATION",
+  "PSYCHIATRY",
+  "ARTHROSCOPY",
+  "DENTAL & FACIO MAXILLARY",
+  "ONCOLOGY",
+  "INTENSIVISTS & CRITICAL CARE",
+  "ANAESTHESIOLOGY",
+  "GASTROENTEROLOGY",
+  "ENDOCRINE SURGERY",
+  "SURGICAL GASTROENTEROLOGY",
+  "NEUROSURGERY",
+  "DERMATOLOGY",
+  "VASCULAR SURGERY",
+  "CARDIOTHORACIC SURGERY",
+  "MICROBIOLOGY",
+  "ENDOCRINOLOGY"
 ];
 
 export default function Healthcare() {
@@ -53,6 +68,18 @@ export default function Healthcare() {
     });
 
     const [selectedDoctor, setSelectedDoctor] = useState(null);
+
+    // Dynamic list of all departments present in data following canonical order
+    const allDepartments = useMemo(() => {
+        const ordered = [...EXACT_DEPARTMENT_ORDER];
+        doctorsData.forEach(d => {
+            const dept = (d.department || d.speciality || "").toUpperCase();
+            if (dept && !ordered.includes(dept)) {
+                ordered.push(dept);
+            }
+        });
+        return ordered;
+    }, []);
 
     // Resolve images
     const allDoctors = useMemo(() => {
@@ -83,15 +110,15 @@ export default function Healthcare() {
     const groupedDepartments = useMemo(() => {
         const groups = {};
         filteredDoctors.forEach((doc) => {
-            const dept = (doc.department || doc.speciality || "OTHER SPECIALITIES").toUpperCase();
+            const dept = (doc.department || doc.speciality || "").toUpperCase();
             if (!groups[dept]) groups[dept] = [];
             groups[dept].push(doc);
         });
 
         const result = [];
 
-        // 1. First add the 13 exact departments in their exact sequence
-        EXACT_DEPARTMENT_ORDER.forEach((dept) => {
+        // Add each department in canonical order
+        allDepartments.forEach((dept) => {
             if (groups[dept] && groups[dept].length > 0) {
                 result.push({
                     department: dept,
@@ -100,9 +127,9 @@ export default function Healthcare() {
             }
         });
 
-        // 2. Add any other departments (if any) at the end
+        // Add any remaining unlisted departments (if any)
         Object.keys(groups).forEach((dept) => {
-            if (!EXACT_DEPARTMENT_ORDER.includes(dept) && groups[dept].length > 0) {
+            if (!allDepartments.includes(dept) && groups[dept].length > 0) {
                 result.push({
                     department: dept,
                     docs: groups[dept]
@@ -111,7 +138,7 @@ export default function Healthcare() {
         });
 
         return result;
-    }, [filteredDoctors]);
+    }, [filteredDoctors, allDepartments]);
 
     return (
         <div className="font-[Poppins] bg-slate-50 min-h-screen pt-4 sm:pt-6 pb-24">
@@ -125,7 +152,7 @@ export default function Healthcare() {
                     Our <span className="text-[#B61B1F]">Doctors & Specialists</span>
                 </h1>
                 <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-3xl">
-                    Meet our team of experienced consultants and surgeons across 13+ clinical departments dedicated to compassionate, round-the-clock patient care.
+                    Meet our team of experienced consultants and surgeons across all specialized departments dedicated to compassionate, round-the-clock patient care.
                 </p>
             </div>
 
@@ -149,7 +176,7 @@ export default function Healthcare() {
                         )}
                     </div>
 
-                    {/* SPECIALITY DROPDOWN IN EXACT ORDER */}
+                    {/* SPECIALITY DROPDOWN FOR ALL DEPARTMENTS */}
                     <div className="flex items-center border border-slate-200 rounded-full px-4 bg-slate-50/50 shadow-inner focus-within:border-[#B61B1F] focus-within:bg-white transition">
                         <FaUserMd className="mr-2 text-slate-400 shrink-0" />
                         <select
@@ -157,8 +184,8 @@ export default function Healthcare() {
                             value={filters.speciality}
                             onChange={e => setFilters({ ...filters, speciality: e.target.value })}
                         >
-                            <option value="">All Departments (13+)</option>
-                            {EXACT_DEPARTMENT_ORDER.map(dept => (
+                            <option value="">All Departments ({allDepartments.length})</option>
+                            {allDepartments.map(dept => (
                                 <option key={dept} value={dept}>{dept}</option>
                             ))}
                         </select>
@@ -192,7 +219,7 @@ export default function Healthcare() {
                     >
                         ALL
                     </button>
-                    {EXACT_DEPARTMENT_ORDER.map(dept => (
+                    {allDepartments.map(dept => (
                         <button
                             key={dept}
                             onClick={() => setFilters({ ...filters, speciality: dept })}
@@ -208,7 +235,7 @@ export default function Healthcare() {
                 </div>
             </div>
 
-            {/* DOCTORS LIST GROUPED BY DEPARTMENT IN EXACT ORDER */}
+            {/* DOCTORS LIST GROUPED BY DEPARTMENT */}
             <div className="max-w-7xl mx-auto mt-10 px-4 sm:px-6 space-y-12">
                 {groupedDepartments.length === 0 ? (
                     <div className="bg-white rounded-2xl p-12 text-center border border-slate-200 shadow-sm max-w-lg mx-auto">
