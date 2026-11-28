@@ -274,7 +274,7 @@ export default function Healthcare() {
                             </div>
 
                             {/* DOCTORS IN THIS EXACT DEPARTMENT */}
-                            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
                                 {docs.map((doc, index) => (
                                     <motion.div
                                         key={doc.id || index}
@@ -285,16 +285,20 @@ export default function Healthcare() {
                                         className="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 p-5 text-center border border-slate-100 flex flex-col justify-between group"
                                     >
                                         <div>
-                                            <div className="relative overflow-hidden rounded-xl bg-slate-50 mb-4 aspect-[4/5] max-h-64 flex items-center justify-center">
+                                            <div className="relative overflow-hidden rounded-2xl bg-slate-100 mb-4 aspect-[4/3] w-full flex items-center justify-center shadow-inner">
                                                 <motion.img
                                                     whileHover={{ scale: 1.05 }}
-                                                    transition={{ duration: 0.3 }}
+                                                    transition={{ duration: 0.35 }}
                                                     src={doc.image}
                                                     alt={doc.name}
-                                                    className="w-full h-full object-cover object-top"
+                                                    className={`w-full h-full ${
+                                                        doc.image && doc.image.includes("Dummydoctor")
+                                                            ? "object-contain p-8"
+                                                            : "object-cover object-[center_25%]"
+                                                    }`}
                                                 />
                                                 {doc.type && (
-                                                    <span className="absolute top-2.5 right-2.5 bg-blue-950/80 backdrop-blur-sm text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+                                                    <span className="absolute top-3 right-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">
                                                         {doc.type === "full-time" ? "Full Time" : doc.type === "regular-op" ? "Regular OP" : "Part Time"}
                                                     </span>
                                                 )}
@@ -362,11 +366,15 @@ export default function Healthcare() {
                             <FaTimes />
                         </button>
 
-                        <div className="relative w-36 h-36 mx-auto rounded-full overflow-hidden shadow-lg border-4 border-slate-100">
+                        <div className="relative w-36 h-36 mx-auto rounded-full overflow-hidden shadow-lg border-4 border-slate-100 bg-slate-50">
                             <img
                                 src={selectedDoctor.image}
                                 alt={selectedDoctor.name}
-                                className="w-full h-full object-cover object-top"
+                                className={`w-full h-full ${
+                                    selectedDoctor.image && selectedDoctor.image.includes("Dummydoctor")
+                                        ? "object-contain p-4"
+                                        : "object-cover object-[center_25%]"
+                                }`}
                             />
                         </div>
 
