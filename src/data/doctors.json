@@ -1,8 +1,11 @@
 [
   {
     "id": 1,
-    "name": "Dr. M.R. Jaymohan Unnithan",
-    "speciality": "Pulmonology",
+    "name": "Dr. Jaymohan Unnithan",
+    "fullName": "Dr. M.R. Jaymohan Unnithan",
+    "qualification": "",
+    "speciality": "PULMONOLOGY",
+    "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. M.R. JAYMOHAN UNNITHAN.jpg",
     "type": "full-time"
@@ -10,7 +13,10 @@
   {
     "id": 2,
     "name": "Prof. Dr. K. Srikanth",
-    "speciality": "Pulmonology",
+    "fullName": "Prof. Dr. K. Srikanth",
+    "qualification": "MD (TB & RESP. MED.)",
+    "speciality": "PULMONOLOGY",
+    "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. K.SRIKANTH.jpg",
     "type": "full-time"
@@ -18,7 +24,10 @@
   {
     "id": 3,
     "name": "Dr. V. Nandagopal",
-    "speciality": "Pulmonology",
+    "fullName": "Dr. V. Nandagopal",
+    "qualification": "",
+    "speciality": "PULMONOLOGY",
+    "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/Dr. Nandagopal.png",
     "type": "full-time"
@@ -26,15 +35,43 @@
   {
     "id": 4,
     "name": "Dr. S. Nagarajan",
-    "speciality": "Pulmonology",
+    "fullName": "Dr. S. Nagarajan",
+    "qualification": "",
+    "speciality": "PULMONOLOGY",
+    "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. S. NAGARAJAN.jpg",
     "type": "full-time"
   },
   {
+    "id": 9,
+    "name": "Dr. K. Vinodh",
+    "fullName": "Dr. K. Vinodh",
+    "qualification": "",
+    "speciality": "ORTHOPEDICS",
+    "department": "ORTHOPEDICS",
+    "gender": "Male",
+    "image": "assets/Final/DR. K.VINODH.jpg",
+    "type": "full-time"
+  },
+  {
+    "id": 18,
+    "name": "Dr. Ramkumar",
+    "fullName": "Dr. Ramkumar",
+    "qualification": "",
+    "speciality": "NEUROLOGY",
+    "department": "NEUROLOGY",
+    "gender": "Male",
+    "image": "assets/Final/DR Ramkumar.jpeg",
+    "type": "full-time"
+  },
+  {
     "id": 5,
     "name": "Dr. M. Sathish Kumar",
-    "speciality": "Cardiology",
+    "fullName": "Dr. M. Sathish Kumar",
+    "qualification": "",
+    "speciality": "CARDIOLOGY",
+    "department": "CARDIOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR.  M.SATHISH KUMAR .jpg",
     "type": "full-time"
@@ -42,7 +79,10 @@
   {
     "id": 6,
     "name": "Dr. P.R. Vaidyanathan",
-    "speciality": "Cardiology",
+    "fullName": "Dr. P.R. Vaidyanathan",
+    "qualification": "",
+    "speciality": "CARDIOLOGY",
+    "department": "CARDIOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. P.R.VAIDYNATHAN.jpg",
     "type": "full-time"
@@ -50,39 +90,43 @@
   {
     "id": 7,
     "name": "Dr. S. Balakumar",
-    "speciality": "General & Laparoscopic Surgery",
+    "fullName": "Dr. S. Balakumar",
+    "qualification": "",
+    "speciality": "GENERAL AND LAPROSCOPIC SURGERY",
+    "department": "GENERAL AND LAPROSCOPIC SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR. S. BALAKUMAR.jpg",
     "type": "full-time"
   },
   {
     "id": 8,
-    "name": "Dr. V.P. Shanmuga Sundaram",
-    "speciality": "General & Laparoscopic Surgery",
+    "name": "Dr. V.P. Shanmugam Sundaram",
+    "fullName": "Dr. V.P. Shanmugam Sundaram",
+    "qualification": "",
+    "speciality": "GENERAL AND LAPROSCOPIC SURGERY",
+    "department": "GENERAL AND LAPROSCOPIC SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR. V.P.SHANUMGA SUNDARAM.jpg",
     "type": "full-time"
   },
   {
-    "id": 9,
-    "name": "Dr. K. Vinodh",
-    "speciality": "Orthopaedics",
-    "gender": "Male",
-    "image": "assets/Final/DR. K.VINODH.jpg",
-    "type": "full-time"
-  },
-  {
     "id": 12,
     "name": "Dr. M. Senthil Kumar",
-    "speciality": "Diabetology & General Medicine",
+    "fullName": "Dr. M. Senthil Kumar",
+    "qualification": "",
+    "speciality": "DIABETOLOGY",
+    "department": "DIABETOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. M. SENTHILKUMAR.jpg",
     "type": "full-time"
   },
   {
     "id": 13,
-    "name": "Dr. S. Sangeetha",
-    "speciality": "Radiology",
+    "name": "Dr. Sangeetha S",
+    "fullName": "Dr. S. Sangeetha",
+    "qualification": "",
+    "speciality": "RADIOLOGY",
+    "department": "RADIOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR.S. SANGEETHA.jpg",
     "type": "full-time"
@@ -90,23 +134,21 @@
   {
     "id": 14,
     "name": "Dr. G. Murugesan",
-    "speciality": "Neuro & Endovascular Surgery",
+    "fullName": "Dr. G. Murugesan",
+    "qualification": "",
+    "speciality": "NEURO SURGEON & ENDO VASCULAR SURGEON",
+    "department": "NEURO SURGEON & ENDO VASCULAR SURGEON",
     "gender": "Male",
     "image": "assets/Final/DR.G. MURUGESAN.jpg",
     "type": "regular-op"
   },
   {
-    "id": 18,
-    "name": "Dr. Ram Kumar",
-    "speciality": "Neurology",
-    "gender": "Male",
-    "image": "assets/Final/DR Ramkumar.jpeg",
-    "type": "full-time"
-  },
-  {
     "id": 19,
-    "name": "Dr. V. Venkataraman",
+    "name": "Dr. V. Venkatraman",
+    "fullName": "Dr. V. Venkatraman",
+    "qualification": "MBBS, MS (ENT) JIPMER",
     "speciality": "ENT",
+    "department": "ENT",
     "gender": "Male",
     "image": "assets/Final/DR. V. VENKATRAMAN.jpg",
     "type": "full-time"
@@ -114,31 +156,54 @@
   {
     "id": 22,
     "name": "Dr. Ponni Sunder",
-    "speciality": "Obstetrics & Gynaecology",
+    "fullName": "Dr. Ponni Sunder",
+    "qualification": "",
+    "speciality": "OBSTETRICS AND GYNAECOLOGY",
+    "department": "OBSTETRICS AND GYNAECOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR.PONNI SUNDER.jpg",
     "type": "full-time"
   },
   {
-    "id": 21,
-    "name": "Dr. S. Abinaya",
-    "speciality": "Obstetrics & Gynaecology",
-    "gender": "Female",
-    "image": "assets/Final/DR.S.ABINAYA.jpg",
-    "type": "full-time"
-  },
-  {
     "id": 23,
     "name": "Dr. K. Kokila",
-    "speciality": "Obstetrics & Gynaecology",
+    "fullName": "Dr. K. Kokila",
+    "qualification": "",
+    "speciality": "OBSTETRICS AND GYNAECOLOGY",
+    "department": "OBSTETRICS AND GYNAECOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR.K.KOKILA.jpg",
     "type": "full-time"
   },
   {
+    "id": 21,
+    "name": "Dr. Abinaya",
+    "fullName": "Dr. S. Abinaya",
+    "qualification": "",
+    "speciality": "OBSTETRICS AND GYNAECOLOGY",
+    "department": "OBSTETRICS AND GYNAECOLOGY",
+    "gender": "Female",
+    "image": "assets/Final/DR.S.ABINAYA.jpg",
+    "type": "full-time"
+  },
+  {
+    "id": 55,
+    "name": "Dr. Geetha Rani",
+    "fullName": "Dr. S. Geetha Rani",
+    "qualification": "",
+    "speciality": "OBSTETRICS AND GYNAECOLOGY",
+    "department": "OBSTETRICS AND GYNAECOLOGY",
+    "gender": "Female",
+    "image": "assets/Final/Dummydoctor.jpg",
+    "type": "regular-op"
+  },
+  {
     "id": 24,
-    "name": "Dr. P. Senthil Kumar",
-    "speciality": "Paediatrics",
+    "name": "Dr. P. Senthilkumar",
+    "fullName": "Dr. P. Senthil Kumar",
+    "qualification": "",
+    "speciality": "PAEDIATRICS",
+    "department": "PAEDIATRICS",
     "gender": "Male",
     "image": "assets/Final/DR. P. SENTHILKUMAR.jpg",
     "type": "full-time"
@@ -146,7 +211,10 @@
   {
     "id": 25,
     "name": "Dr. V. Shanmugapriya",
-    "speciality": "Paediatrics",
+    "fullName": "Dr. V. Shanmugapriya",
+    "qualification": "",
+    "speciality": "PAEDIATRICS",
+    "department": "PAEDIATRICS",
     "gender": "Female",
     "image": "assets/Final/DR. V. SHANUMGAPRIYA.jpg",
     "type": "full-time"
@@ -154,7 +222,10 @@
   {
     "id": 26,
     "name": "Dr. Sathyan V.K",
-    "speciality": "Paediatrics",
+    "fullName": "Dr. Sathyan V.K",
+    "qualification": "",
+    "speciality": "PAEDIATRICS",
+    "department": "PAEDIATRICS",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -162,7 +233,10 @@
   {
     "id": 27,
     "name": "Dr. R.P. Dharmendra",
-    "speciality": "Paediatrics",
+    "fullName": "Dr. R.P. Dharmendra",
+    "qualification": "",
+    "speciality": "PAEDIATRICS",
+    "department": "PAEDIATRICS",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -170,7 +244,10 @@
   {
     "id": 28,
     "name": "Dr. M. Ramalingam",
-    "speciality": "Urology & Kidney Transplant Surgery",
+    "fullName": "Dr. M. Ramalingam",
+    "qualification": "",
+    "speciality": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
+    "department": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR. M. RAMALINGAM.jpg",
     "type": "full-time"
@@ -178,7 +255,10 @@
   {
     "id": 29,
     "name": "Dr. K. Senthil",
-    "speciality": "Urology & Kidney Transplant Surgery",
+    "fullName": "Dr. K. Senthil",
+    "qualification": "",
+    "speciality": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
+    "department": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR.K. SENTHILjpg.jpg",
     "type": "full-time"
@@ -186,7 +266,10 @@
   {
     "id": 30,
     "name": "Dr. N. Sivasankaran",
-    "speciality": "Urology & Kidney Transplant Surgery",
+    "fullName": "Dr. N. Sivasankaran",
+    "qualification": "",
+    "speciality": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
+    "department": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"
@@ -194,7 +277,10 @@
   {
     "id": 31,
     "name": "Dr. R. Gandhimohan",
-    "speciality": "Nephrology & Kidney Transplantation",
+    "fullName": "Dr. R. Gandhimohan",
+    "qualification": "MD, DM (NEPHRO)",
+    "speciality": "NEPHROLOGY & KIDNEY TRANSPLANTATION",
+    "department": "NEPHROLOGY & KIDNEY TRANSPLANTATION",
     "gender": "Male",
     "image": "assets/Final/DR. R. GANDHIMOHAN.jpg",
     "type": "full-time"
@@ -202,7 +288,10 @@
   {
     "id": 32,
     "name": "Dr. Vinod Balaji K",
+    "fullName": "Dr. Vinod Balaji K",
+    "qualification": "",
     "speciality": "Psychiatry",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -210,7 +299,10 @@
   {
     "id": 33,
     "name": "Dr. R. Jayakumar",
+    "fullName": "Dr. R. Jayakumar",
+    "qualification": "",
     "speciality": "Arthroscopy",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/DR.R. JAYAKUMAR.jpg",
     "type": "part-time"
@@ -218,7 +310,10 @@
   {
     "id": 35,
     "name": "Dr. Pradeep Raja S",
+    "fullName": "Dr. Pradeep Raja S",
+    "qualification": "",
     "speciality": "Dental & Facio Maxillary",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/DR. PRADEEP RAJA.jpg",
     "type": "regular-op"
@@ -226,7 +321,10 @@
   {
     "id": 36,
     "name": "Dr. Manasa V Prabhu",
+    "fullName": "Dr. Manasa V Prabhu",
+    "qualification": "",
     "speciality": "Dental & Facio Maxillary",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -234,7 +332,10 @@
   {
     "id": 40,
     "name": "Dr. N. Selvaraj",
+    "fullName": "Dr. N. Selvaraj",
+    "qualification": "",
     "speciality": "Oncology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/DR.N.SELVARAJ.jpg",
     "type": "regular-op"
@@ -242,7 +343,10 @@
   {
     "id": 41,
     "name": "Dr. Alwin",
+    "fullName": "Dr. Alwin",
+    "qualification": "",
     "speciality": "Intensivists",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dr. Alwin.png",
     "type": "regular-op"
@@ -250,7 +354,10 @@
   {
     "id": 42,
     "name": "Dr. Venkatesh",
+    "fullName": "Dr. Venkatesh",
+    "qualification": "",
     "speciality": "Anaesthesiology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"
@@ -258,7 +365,10 @@
   {
     "id": 43,
     "name": "Dr. S. Saranya Vishumathy",
+    "fullName": "Dr. S. Saranya Vishumathy",
+    "qualification": "",
     "speciality": "Anaesthesiology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/DR. S.SARANYA VISHUMATHY.jpg",
     "type": "full-time"
@@ -266,7 +376,10 @@
   {
     "id": 44,
     "name": "Dr. Manivannan",
+    "fullName": "Dr. Manivannan",
+    "qualification": "",
     "speciality": "Oncology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -274,7 +387,10 @@
   {
     "id": 45,
     "name": "Dr. Raja",
+    "fullName": "Dr. Raja",
+    "qualification": "",
     "speciality": "Gastroenterology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"
@@ -282,23 +398,21 @@
   {
     "id": 46,
     "name": "Dr. Ravikumar",
+    "fullName": "Dr. Ravikumar",
+    "qualification": "",
     "speciality": "Endocrine Surgery",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "regular-op"
-  },
-  {
-    "id": 47,
-    "name": "Dr. Geetharaani",
-    "speciality": "Obstetrics & Gynaecology",
-    "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
   },
   {
     "id": 48,
     "name": "Dr. Karthik Mathivannan",
+    "fullName": "Dr. Karthik Mathivannan",
+    "qualification": "",
     "speciality": "Surgical Gastroenterology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -306,7 +420,10 @@
   {
     "id": 49,
     "name": "Dr. Jayakumar",
+    "fullName": "Dr. Jayakumar",
+    "qualification": "",
     "speciality": "Orthopaedics",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "part-time"
@@ -314,7 +431,10 @@
   {
     "id": 50,
     "name": "Dr. Anandha Shanumugaraj",
+    "fullName": "Dr. Anandha Shanumugaraj",
+    "qualification": "",
     "speciality": "Neurosurgery",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "part-time"
@@ -322,7 +442,10 @@
   {
     "id": 51,
     "name": "Dr. Eswaramoorthy",
+    "fullName": "Dr. Eswaramoorthy",
+    "qualification": "",
     "speciality": "Neurosurgery",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "part-time"
@@ -330,7 +453,10 @@
   {
     "id": 52,
     "name": "Dr. Rajkumar",
+    "fullName": "Dr. Rajkumar",
+    "qualification": "",
     "speciality": "Psychiatry",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "part-time"
@@ -338,7 +464,10 @@
   {
     "id": 53,
     "name": "Dr. Manveen Kaur",
+    "fullName": "Dr. Manveen Kaur",
+    "qualification": "",
     "speciality": "Dermatology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"
@@ -346,23 +475,21 @@
   {
     "id": 54,
     "name": "Dr. Malathy",
+    "fullName": "Dr. Malathy",
+    "qualification": "",
     "speciality": "Obstetrics & Gynaecology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"
   },
   {
-    "id": 55,
-    "name": "Dr. S. Geetha Rani",
-    "speciality": "Obstetrics & Gynaecology",
-    "gender": "Female",
-    "image": "assets/Final/Dummydoctor.jpg",
-    "type": "regular-op"
-  },
-  {
     "id": 56,
     "name": "Dr. Kiruthika Selvanayaki",
+    "fullName": "Dr. Kiruthika Selvanayaki",
+    "qualification": "",
     "speciality": "Obstetrics & Gynaecology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -370,7 +497,10 @@
   {
     "id": 57,
     "name": "Dr. Prema Nalligounder",
+    "fullName": "Dr. Prema Nalligounder",
+    "qualification": "",
     "speciality": "Obstetrics & Gynaecology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -378,7 +508,10 @@
   {
     "id": 58,
     "name": "Dr. Uthra Priyadharshini",
+    "fullName": "Dr. Uthra Priyadharshini",
+    "qualification": "",
     "speciality": "Obstetrics & Gynaecology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -386,7 +519,10 @@
   {
     "id": 59,
     "name": "Dr. Kavitha",
+    "fullName": "Dr. Kavitha",
+    "qualification": "",
     "speciality": "Obstetrics & Gynaecology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -394,7 +530,10 @@
   {
     "id": 60,
     "name": "Dr. Ganesan",
+    "fullName": "Dr. Ganesan",
+    "qualification": "",
     "speciality": "Vascular Surgery",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "regular-op"
@@ -402,7 +541,10 @@
   {
     "id": 61,
     "name": "Dr. Elavarsan",
+    "fullName": "Dr. Elavarsan",
+    "qualification": "",
     "speciality": "Cardiothoracic Surgery",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"
@@ -410,7 +552,10 @@
   {
     "id": 62,
     "name": "Dr. Banumathi",
+    "fullName": "Dr. Banumathi",
+    "qualification": "",
     "speciality": "Microbiology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"
@@ -418,7 +563,10 @@
   {
     "id": 63,
     "name": "Dr. Ravi Kumar",
+    "fullName": "Dr. Ravi Kumar",
+    "qualification": "",
     "speciality": "Endocrinology",
+    "department": "OTHER SPECIALITIES",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg",
     "type": "full-time"

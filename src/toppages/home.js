@@ -1115,6 +1115,22 @@ export default function Home() {
                   </p>
                 </div>
               </div>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                <button
+                  onClick={() => navigate("/doctors")}
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#B61B1F] to-[#7A1216] px-6 py-3.5 text-xs sm:text-sm font-bold text-white shadow-lg shadow-red-900/20 transition hover:from-[#9B171A] hover:to-[#630E12]"
+                >
+                  <span>View Doctors by Department</span>
+                  <span>→</span>
+                </button>
+                <button
+                  onClick={() => navigate("/appointment")}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-xs sm:text-sm font-bold text-slate-700 shadow-sm transition hover:bg-slate-50"
+                >
+                  <span>Book Consultation</span>
+                </button>
+              </div>
             </motion.div>
 
           </div>

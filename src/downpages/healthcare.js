@@ -6,6 +6,8 @@ import {
     FaUserMd,
     FaTransgender,
     FaTimes,
+    FaStethoscope,
+    FaHospital,
 } from "react-icons/fa";
 import doctorsData from "../data/doctors.json";
 
@@ -24,6 +26,23 @@ const resolveImage = (path) => {
   return path;
 };
 
+// Exact canonical list order of departments requested
+const EXACT_DEPARTMENT_ORDER = [
+  "PULMONOLOGY",
+  "ORTHOPEDICS",
+  "NEUROLOGY",
+  "CARDIOLOGY",
+  "GENERAL AND LAPROSCOPIC SURGERY",
+  "DIABETOLOGY",
+  "RADIOLOGY",
+  "NEURO SURGEON & ENDO VASCULAR SURGEON",
+  "ENT",
+  "OBSTETRICS AND GYNAECOLOGY",
+  "PAEDIATRICS",
+  "UROLOGY & KIDNEY TRANSPLANT SURGERY",
+  "NEPHROLOGY & KIDNEY TRANSPLANTATION"
+];
+
 export default function Healthcare() {
     const navigate = useNavigate();
 
@@ -35,190 +54,335 @@ export default function Healthcare() {
 
     const [selectedDoctor, setSelectedDoctor] = useState(null);
 
-    const doctors = useMemo(() => {
-        const list = doctorsData.map((doc) => ({
+    // Resolve images
+    const allDoctors = useMemo(() => {
+        return doctorsData.map((doc) => ({
             ...doc,
             image: resolveImage(doc.image)
         }));
-        // Group by speciality (department) preserving order
-        const grouped = {};
-        list.forEach((doc) => {
-            const dept = doc.speciality;
-            if (!grouped[dept]) grouped[dept] = [];
-            grouped[dept].push(doc);
-        });
-        // Sort each department's doctors by employment type order
-        const typeOrder = { "full-time": 0, "regular-op": 1, "part-time": 2 };
-        Object.values(grouped).forEach((arr) => {
-            arr.sort((a, b) => {
-                const orderA = typeOrder[a.type] ?? 3;
-                const orderB = typeOrder[b.type] ?? 3;
-                if (orderA !== orderB) return orderA - orderB;
-                return a.name.localeCompare(b.name);
-            });
-        });
-        // Flatten back preserving department order
-        const orderedDepts = Object.keys(grouped).sort();
-        return orderedDepts.flatMap((dept) => grouped[dept]);
     }, []);
 
-    // ⭐ AUTO SPECIALITY DROPDOWN
-    const specialities = [
-        ...new Set(doctors.map(doc => doc.speciality))
-    ];
+    // Filter doctors by name, department, gender
+    const filteredDoctors = useMemo(() => {
+        return allDoctors.filter(d => {
+            const matchesName = filters.name === "" ||
+                d.name.toLowerCase().includes(filters.name.toLowerCase()) ||
+                (d.fullName && d.fullName.toLowerCase().includes(filters.name.toLowerCase()));
 
-    // ⭐ FILTER SEARCH
-    const filteredDoctors = doctors.filter(d => {
-        return (
-            d.name.toLowerCase().includes(filters.name.toLowerCase()) &&
-            (filters.speciality === "" || d.speciality === filters.speciality) &&
-            (filters.gender === "" || d.gender === filters.gender)
-        );
-    });
+            const matchesDept = filters.speciality === "" ||
+                d.speciality.toUpperCase() === filters.speciality.toUpperCase() ||
+                (d.department && d.department.toUpperCase() === filters.speciality.toUpperCase());
+
+            const matchesGender = filters.gender === "" || d.gender === filters.gender;
+
+            return matchesName && matchesDept && matchesGender;
+        });
+    }, [allDoctors, filters]);
+
+    // Group filtered doctors by department preserving the exact department order
+    const groupedDepartments = useMemo(() => {
+        const groups = {};
+        filteredDoctors.forEach((doc) => {
+            const dept = (doc.department || doc.speciality || "OTHER SPECIALITIES").toUpperCase();
+            if (!groups[dept]) groups[dept] = [];
+            groups[dept].push(doc);
+        });
+
+        const result = [];
+
+        // 1. First add the 13 exact departments in their exact sequence
+        EXACT_DEPARTMENT_ORDER.forEach((dept) => {
+            if (groups[dept] && groups[dept].length > 0) {
+                result.push({
+                    department: dept,
+                    docs: groups[dept]
+                });
+            }
+        });
+
+        // 2. Add any other departments (if any) at the end
+        Object.keys(groups).forEach((dept) => {
+            if (!EXACT_DEPARTMENT_ORDER.includes(dept) && groups[dept].length > 0) {
+                result.push({
+                    department: dept,
+                    docs: groups[dept]
+                });
+            }
+        });
+
+        return result;
+    }, [filteredDoctors]);
 
     return (
-        <div className="font-[Poppins] bg-gradient-to-b from-white via-gray-50 to-gray-100 min-h-screen pt-4 sm:pt-6 pb-20">
+        <div className="font-[Poppins] bg-slate-50 min-h-screen pt-4 sm:pt-6 pb-24">
 
-            {/* Filters */}
-            <div className="max-w-7xl mx-auto mt-6 px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
-                {/* NAME SEARCH */}
-                <div className="flex items-center border rounded-full px-4 bg-white shadow-sm">
-                    <FaSearch className="mr-2 text-gray-400 shrink-0" />
-                    <input
-                        placeholder="Search Doctor"
-                        className="w-full py-2.5 outline-none text-sm bg-transparent"
-                        value={filters.name}
-                        onChange={e => setFilters({ ...filters, name: e.target.value })}
-                    />
+            {/* Page Title & Breadcrumb */}
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-8 text-center sm:text-left">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-100 text-[#B61B1F] text-xs font-bold mb-3 uppercase tracking-wider">
+                    <FaHospital /> Hindusthan Hospital, Coimbatore
                 </div>
-
-                {/* SPECIALITY */}
-                <div className="flex items-center border rounded-full px-4 bg-white shadow-sm">
-                    <FaUserMd className="mr-2 text-gray-400 shrink-0" />
-                    <select
-                        className="w-full py-2.5 outline-none bg-transparent text-sm"
-                        value={filters.speciality}
-                        onChange={e => setFilters({ ...filters, speciality: e.target.value })}
-                    >
-                        <option value="">All Specialities</option>
-                        {specialities.map(sp => (
-                            <option key={sp} value={sp}>{sp}</option>
-                        ))}
-                    </select>
-                </div>
-
-                {/* GENDER */}
-                <div className="flex items-center border rounded-full px-4 bg-white shadow-sm sm:col-span-2 lg:col-span-1">
-                    <FaTransgender className="mr-2 text-gray-400 shrink-0" />
-                    <select
-                        className="w-full py-2.5 outline-none bg-transparent text-sm"
-                        value={filters.gender}
-                        onChange={e => setFilters({ ...filters, gender: e.target.value })}
-                    >
-                        <option value="">All Genders</option>
-                        <option value="Male">Male</option>
-                        <option value="Female">Female</option>
-                    </select>
-                </div>
-
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
+                    Our <span className="text-[#B61B1F]">Doctors & Specialists</span>
+                </h1>
+                <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-3xl">
+                    Meet our team of experienced consultants and surgeons across 13+ clinical departments dedicated to compassionate, round-the-clock patient care.
+                </p>
             </div>
 
-            {/* DOCTOR CARDS */}
-            <div className="max-w-7xl mx-auto mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 sm:px-6">
-                {filteredDoctors.map((doc, index) => (
-                    <motion.div
-                        key={doc.id}
-                        initial={{ opacity: 0, y: 30 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        transition={{ duration: .4, delay: Math.min(index, 6) * .05 }}
-                        className="bg-white rounded-2xl shadow-md hover:shadow-xl transition p-5 sm:p-6 text-center border border-slate-100"
-                    >
-                        <motion.img
-                            whileHover={{ scale: 1.03 }}
-                            src={doc.image}
-                            alt={doc.name}
-                            className="w-full h-64 sm:h-72 object-cover object-top rounded-xl bg-slate-50"
+            {/* Filters Bar */}
+            <div className="max-w-7xl mx-auto px-4 sm:px-6">
+                <div className="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+                    {/* NAME SEARCH */}
+                    <div className="flex items-center border border-slate-200 rounded-full px-4 bg-slate-50/50 shadow-inner focus-within:border-[#B61B1F] focus-within:bg-white transition">
+                        <FaSearch className="mr-2 text-slate-400 shrink-0" />
+                        <input
+                            placeholder="Search Doctor by Name..."
+                            className="w-full py-2.5 outline-none text-xs sm:text-sm bg-transparent text-slate-900 placeholder:text-slate-400"
+                            value={filters.name}
+                            onChange={e => setFilters({ ...filters, name: e.target.value })}
                         />
-
-                        <h3 className="mt-4 font-bold text-lg sm:text-xl text-blue-900 leading-snug">
-                            {doc.name} {doc.type && (<span className="inline-block bg-blue-100 text-blue-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded">{doc.type === 'full-time' ? 'FULL TIME' : doc.type === 'regular-op' ? 'REGULAR OP' : 'PART TIME'}</span>)}
-                        </h3>
-
-                        <p className="text-gray-600 text-sm mt-1">
-                            {doc.speciality}
-                        </p>
-
-                        <div className="mt-5 flex justify-center gap-3">
-                            <button
-                                onClick={() => setSelectedDoctor(doc)}
-                                className="px-4 sm:px-5 py-2 border border-blue-700 text-blue-700 text-sm font-semibold rounded-full hover:bg-blue-50 transition"
-                            >
-                                View Details
+                        {filters.name && (
+                            <button onClick={() => setFilters({ ...filters, name: "" })} className="text-slate-400 hover:text-slate-600 p-1">
+                                <FaTimes />
                             </button>
+                        )}
+                    </div>
 
+                    {/* SPECIALITY DROPDOWN IN EXACT ORDER */}
+                    <div className="flex items-center border border-slate-200 rounded-full px-4 bg-slate-50/50 shadow-inner focus-within:border-[#B61B1F] focus-within:bg-white transition">
+                        <FaUserMd className="mr-2 text-slate-400 shrink-0" />
+                        <select
+                            className="w-full py-2.5 outline-none bg-transparent text-xs sm:text-sm text-slate-800 cursor-pointer"
+                            value={filters.speciality}
+                            onChange={e => setFilters({ ...filters, speciality: e.target.value })}
+                        >
+                            <option value="">All Departments (13+)</option>
+                            {EXACT_DEPARTMENT_ORDER.map(dept => (
+                                <option key={dept} value={dept}>{dept}</option>
+                            ))}
+                        </select>
+                    </div>
+
+                    {/* GENDER DROPDOWN */}
+                    <div className="flex items-center border border-slate-200 rounded-full px-4 bg-slate-50/50 shadow-inner focus-within:border-[#B61B1F] focus-within:bg-white transition sm:col-span-2 lg:col-span-1">
+                        <FaTransgender className="mr-2 text-slate-400 shrink-0" />
+                        <select
+                            className="w-full py-2.5 outline-none bg-transparent text-xs sm:text-sm text-slate-800 cursor-pointer"
+                            value={filters.gender}
+                            onChange={e => setFilters({ ...filters, gender: e.target.value })}
+                        >
+                            <option value="">All Genders</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                {/* Quick Department Pill Jump Bar */}
+                <div className="mt-4 flex items-center gap-2 overflow-x-auto pb-2 scrollbar-thin">
+                    <button
+                        onClick={() => setFilters({ ...filters, speciality: "" })}
+                        className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
+                            filters.speciality === ""
+                                ? "bg-slate-900 text-white shadow"
+                                : "bg-white text-slate-700 border border-slate-200 hover:border-slate-400"
+                        }`}
+                    >
+                        ALL
+                    </button>
+                    {EXACT_DEPARTMENT_ORDER.map(dept => (
+                        <button
+                            key={dept}
+                            onClick={() => setFilters({ ...filters, speciality: dept })}
+                            className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                                filters.speciality.toUpperCase() === dept
+                                    ? "bg-[#B61B1F] text-white shadow"
+                                    : "bg-white text-slate-700 border border-slate-200 hover:border-slate-400 hover:text-[#B61B1F]"
+                            }`}
+                        >
+                            {dept}
+                        </button>
+                    ))}
+                </div>
+            </div>
+
+            {/* DOCTORS LIST GROUPED BY DEPARTMENT IN EXACT ORDER */}
+            <div className="max-w-7xl mx-auto mt-10 px-4 sm:px-6 space-y-12">
+                {groupedDepartments.length === 0 ? (
+                    <div className="bg-white rounded-2xl p-12 text-center border border-slate-200 shadow-sm max-w-lg mx-auto">
+                        <FaUserMd className="mx-auto text-4xl text-slate-300 mb-3" />
+                        <h3 className="text-lg font-bold text-slate-800">No doctors found</h3>
+                        <p className="text-xs text-slate-500 mt-1">
+                            No doctors matched your current search filters.
+                        </p>
+                        <button
+                            onClick={() => setFilters({ name: "", speciality: "", gender: "" })}
+                            className="mt-4 px-5 py-2 rounded-full bg-[#B61B1F] text-white text-xs font-bold hover:bg-red-800 transition"
+                        >
+                            Reset Filters
+                        </button>
+                    </div>
+                ) : (
+                    groupedDepartments.map(({ department, docs }) => (
+                        <section key={department} id={`dept-${department}`} className="scroll-mt-28">
+
+                            {/* DEPARTMENT HEADER - EXACT FORMAT */}
+                            <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-slate-200 pb-3 mb-6">
+                                <div className="flex items-center gap-3">
+                                    <div className="w-2.5 h-8 rounded-full bg-gradient-to-b from-[#B61B1F] to-[#7A1216]" />
+                                    <div>
+                                        <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-wide uppercase">
+                                            {department}
+                                        </h2>
+                                        <p className="text-[11px] text-slate-500 font-medium">
+                                            Hindusthan Hospital • Department of {department}
+                                        </p>
+                                    </div>
+                                </div>
+                                <span className="text-xs font-bold px-3 py-1 rounded-full bg-red-50 text-[#B61B1F] border border-red-100">
+                                    {docs.length} {docs.length === 1 ? "Specialist" : "Specialists"}
+                                </span>
+                            </div>
+
+                            {/* DOCTORS IN THIS EXACT DEPARTMENT */}
+                            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                                {docs.map((doc, index) => (
+                                    <motion.div
+                                        key={doc.id || index}
+                                        initial={{ opacity: 0, y: 20 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true }}
+                                        transition={{ duration: 0.35, delay: Math.min(index, 4) * 0.05 }}
+                                        className="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 p-5 text-center border border-slate-100 flex flex-col justify-between group"
+                                    >
+                                        <div>
+                                            <div className="relative overflow-hidden rounded-xl bg-slate-50 mb-4 aspect-[4/5] max-h-64 flex items-center justify-center">
+                                                <motion.img
+                                                    whileHover={{ scale: 1.05 }}
+                                                    transition={{ duration: 0.3 }}
+                                                    src={doc.image}
+                                                    alt={doc.name}
+                                                    className="w-full h-full object-cover object-top"
+                                                />
+                                                {doc.type && (
+                                                    <span className="absolute top-2.5 right-2.5 bg-blue-950/80 backdrop-blur-sm text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+                                                        {doc.type === "full-time" ? "Full Time" : doc.type === "regular-op" ? "Regular OP" : "Part Time"}
+                                                    </span>
+                                                )}
+                                            </div>
+
+                                            <h3 className="font-bold text-base sm:text-lg text-slate-900 leading-snug group-hover:text-[#B61B1F] transition">
+                                                {doc.name}
+                                            </h3>
+
+                                            {doc.qualification && (
+                                                <p className="text-[#B61B1F] text-xs font-bold mt-1 tracking-wide">
+                                                    {doc.qualification}
+                                                </p>
+                                            )}
+
+                                            <p className="text-slate-500 text-xs mt-1 font-medium">
+                                                {doc.speciality}
+                                            </p>
+                                        </div>
+
+                                        <div className="mt-5 flex justify-center gap-2 pt-3 border-t border-slate-100">
+                                            <button
+                                                onClick={() => setSelectedDoctor(doc)}
+                                                className="flex-1 px-3 py-2 border border-slate-300 text-slate-700 text-xs font-bold rounded-full hover:bg-slate-50 transition"
+                                            >
+                                                View Details
+                                            </button>
+
+                                            <button
+                                                onClick={() =>
+                                                    navigate("/appointment", {
+                                                        state: {
+                                                            doctorName: doc.name,
+                                                            speciality: doc.speciality,
+                                                            image: doc.image,
+                                                        },
+                                                    })
+                                                }
+                                                className="flex-1 px-3 py-2 bg-gradient-to-r from-[#B61B1F] to-[#7A1216] text-white text-xs font-bold rounded-full hover:opacity-95 transition shadow-sm"
+                                            >
+                                                Book
+                                            </button>
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
+
+                        </section>
+                    ))
+                )}
+            </div>
+
+            {/* DOCTOR DETAILS MODAL */}
+            {selectedDoctor && (
+                <div className="fixed inset-0 bg-black/60 z-[99999] flex justify-center items-center p-4 backdrop-blur-sm">
+                    <motion.div
+                        initial={{ opacity: 0, scale: 0.95 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        className="bg-white p-6 sm:p-8 rounded-3xl max-w-md w-full relative shadow-2xl border border-slate-100"
+                    >
+                        <button
+                            className="absolute right-4 top-4 text-slate-400 hover:text-slate-800 text-lg p-1.5 rounded-full hover:bg-slate-100 transition"
+                            onClick={() => setSelectedDoctor(null)}
+                        >
+                            <FaTimes />
+                        </button>
+
+                        <div className="relative w-36 h-36 mx-auto rounded-full overflow-hidden shadow-lg border-4 border-slate-100">
+                            <img
+                                src={selectedDoctor.image}
+                                alt={selectedDoctor.name}
+                                className="w-full h-full object-cover object-top"
+                            />
+                        </div>
+
+                        <div className="text-center mt-5">
+                            <h3 className="text-xl font-extrabold text-slate-900">
+                                {selectedDoctor.name}
+                            </h3>
+
+                            {selectedDoctor.qualification && (
+                                <p className="text-[#B61B1F] text-xs font-bold mt-1">
+                                    {selectedDoctor.qualification}
+                                </p>
+                            )}
+
+                            <div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+                                <FaStethoscope className="text-[#B61B1F]" />
+                                {selectedDoctor.speciality}
+                            </div>
+
+                            <p className="text-xs text-slate-500 mt-3">
+                                Available for Consultation • Hindusthan Hospital, Avinashi Road, Coimbatore
+                            </p>
+                        </div>
+
+                        <div className="mt-6">
                             <button
-                                onClick={() =>
+                                onClick={() => {
+                                    const doc = selectedDoctor;
+                                    setSelectedDoctor(null);
                                     navigate("/appointment", {
                                         state: {
                                             doctorName: doc.name,
                                             speciality: doc.speciality,
                                             image: doc.image,
                                         },
-                                    })
-                                }
-                                className="px-5 sm:px-6 py-2 bg-blue-700 text-white text-sm font-semibold rounded-full hover:bg-blue-800 transition shadow"
+                                    });
+                                }}
+                                className="w-full py-3 bg-gradient-to-r from-[#B61B1F] to-[#7A1216] text-white font-bold text-sm rounded-full shadow-lg shadow-red-900/20 hover:opacity-95 transition"
                             >
-                                Book
+                                Book Appointment with {selectedDoctor.name}
                             </button>
                         </div>
                     </motion.div>
-                ))}
-            </div>
-
-            {/* MODAL */}
-            {selectedDoctor && (
-                <div className="fixed inset-0 bg-black/60 z-[99999] flex justify-center items-center p-4 backdrop-blur-sm">
-                    <div className="bg-white p-6 sm:p-8 rounded-2xl max-w-md w-full relative shadow-2xl">
-                        <button
-                            className="absolute right-4 top-4 text-gray-500 hover:text-gray-800 text-lg p-1"
-                            onClick={() => setSelectedDoctor(null)}
-                        >
-                            <FaTimes />
-                        </button>
-
-                        <img
-                            src={selectedDoctor.image}
-                            alt={selectedDoctor.name}
-                            className="w-36 h-36 sm:w-40 sm:h-40 object-cover object-top rounded-full mx-auto shadow"
-                        />
-
-                        <h3 className="text-xl font-bold text-center text-slate-900 mt-4">
-                            {selectedDoctor.name}
-                        </h3>
-
-                        <p className="text-center text-rose-600 font-semibold text-sm mt-1">
-                            {selectedDoctor.speciality}
-                        </p>
-
-                        <div className="mt-6 flex justify-center">
-                            <button
-                                onClick={() => {
-                                    setSelectedDoctor(null);
-                                    navigate("/appointment", {
-                                        state: {
-                                            doctorName: selectedDoctor.name,
-                                            speciality: selectedDoctor.speciality,
-                                            image: selectedDoctor.image,
-                                        },
-                                    });
-                                }}
-                                className="w-full py-2.5 bg-gradient-to-r from-blue-700 to-indigo-700 text-white font-bold text-sm rounded-full shadow hover:opacity-95 transition"
-                            >
-                                Book Appointment with {selectedDoctor.name.split(" ")[0]}
-                            </button>
-                        </div>
-                    </div>
                 </div>
             )}
 
