@@ -66,17 +66,6 @@
     "type": "full-time"
   },
   {
-    "id": 5,
-    "name": "Dr. M. Sathish Kumar",
-    "fullName": "Dr. M. Sathish Kumar",
-    "qualification": "",
-    "speciality": "CARDIOLOGY",
-    "department": "CARDIOLOGY",
-    "gender": "Male",
-    "image": "assets/Final/DR.  M.SATHISH KUMAR .jpg",
-    "type": "full-time"
-  },
-  {
     "id": 6,
     "name": "Dr. P.R. Vaidyanathan",
     "fullName": "Dr. P.R. Vaidyanathan",
@@ -85,6 +74,17 @@
     "department": "CARDIOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. P.R.VAIDYNATHAN.jpg",
+    "type": "full-time"
+  },
+  {
+    "id": 5,
+    "name": "Dr. M. Sathish Kumar",
+    "fullName": "Dr. M. Sathish Kumar",
+    "qualification": "",
+    "speciality": "CARDIOLOGY",
+    "department": "CARDIOLOGY",
+    "gender": "Male",
+    "image": "assets/Final/DR.  M.SATHISH KUMAR .jpg",
     "type": "full-time"
   },
   {
