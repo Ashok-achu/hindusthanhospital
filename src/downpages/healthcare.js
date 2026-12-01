@@ -80,12 +80,15 @@ export default function Healthcare() {
         }));
     }, []);
 
-    // Filter doctors by name, department, gender
+    // Filter doctors by name, qualification, designation, department, gender
     const filteredDoctors = useMemo(() => {
         return allDoctors.filter(d => {
+            const q = filters.name.toLowerCase();
             const matchesName = filters.name === "" ||
-                d.name.toLowerCase().includes(filters.name.toLowerCase()) ||
-                (d.fullName && d.fullName.toLowerCase().includes(filters.name.toLowerCase()));
+                d.name.toLowerCase().includes(q) ||
+                (d.fullName && d.fullName.toLowerCase().includes(q)) ||
+                (d.designation && d.designation.toLowerCase().includes(q)) ||
+                (d.qualification && d.qualification.toLowerCase().includes(q));
 
             const matchesDept = filters.speciality === "" ||
                 d.speciality.toUpperCase() === filters.speciality.toUpperCase() ||
@@ -300,12 +303,18 @@ export default function Healthcare() {
                                             </h3>
 
                                             {doc.qualification && (
-                                                <p className="text-[#B61B1F] text-xs font-bold mt-1 tracking-wide">
+                                                <p className="text-slate-600 text-xs font-semibold mt-1 tracking-wide leading-relaxed">
                                                     {doc.qualification}
                                                 </p>
                                             )}
 
-                                            <p className="text-slate-500 text-xs mt-1 font-medium">
+                                            {doc.designation && (
+                                                <p className="text-[#B61B1F] text-xs sm:text-[13px] font-bold mt-1 leading-snug">
+                                                    {doc.designation}
+                                                </p>
+                                            )}
+
+                                            <p className="text-slate-500 text-[11px] mt-1.5 font-medium uppercase tracking-wide">
                                                 {doc.speciality}
                                             </p>
                                         </div>
@@ -375,12 +384,18 @@ export default function Healthcare() {
                             </h3>
 
                             {selectedDoctor.qualification && (
-                                <p className="text-[#B61B1F] text-xs font-bold mt-1">
+                                <p className="text-slate-600 text-xs font-semibold mt-1 leading-relaxed">
                                     {selectedDoctor.qualification}
                                 </p>
                             )}
 
-                            <div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+                            {selectedDoctor.designation && (
+                                <p className="text-[#B61B1F] text-sm font-bold mt-1">
+                                    {selectedDoctor.designation}
+                                </p>
+                            )}
+
+                            <div className="mt-2.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
                                 <FaStethoscope className="text-[#B61B1F]" />
                                 {selectedDoctor.speciality}
                             </div>
