@@ -324,7 +324,7 @@ const FOOT_LAB_PACKAGES = [
       "Biothesiometer Test",
       "ABI / TBI Doppler Test",
       "Fundus Scan",
-      "Pedia Scan"
+      "Podia Scan"
     ],
   },
   {
@@ -1222,7 +1222,7 @@ export default function Home() {
               </span>
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-slate-400 sm:mt-4 sm:text-lg">
-              You need for complete care — under one roof
+              Your need for complete care — under one roof
             </p>
           </motion.div>
           <div className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-6">
@@ -1231,7 +1231,7 @@ export default function Home() {
               { icon: <FaTint />, title: "Blood Bank", desc: "NABH-accredited blood bank with all blood groups and modern storage infrastructure.", link: "/facilities/blood-bank", accent: "#F43F5E", gridClass: "lg:col-span-2" },
               { icon: <FaBed />, title: "Rooms", desc: "Private, semi-private and general wards equipped with modern amenities for comfort.", link: "/facilities/rooms", accent: "#FBBF24", gridClass: "lg:col-span-2" },
               { icon: <FaPills />, title: "Pharmacy", desc: "In-house 24/7 pharmacy stocked with all medications and medical supplies.", link: "/facilities/pharmacy", accent: "#34D399", gridClass: "lg:col-span-2 lg:col-start-2" },
-              { icon: <FaShieldAlt />, title: "Insurance & Cashless", desc: "Empaneled with major insurance providers and TPAs for seamless cashless hospitalization.", link: "/facilities/insurance", accent: "#38BDF8", gridClass: "sm:col-span-2 sm:max-w-[calc(50%-0.75rem)] sm:mx-auto lg:max-w-none lg:mx-0 lg:col-span-2 lg:col-start-4" },
+              { icon: <FaShieldAlt />, title: "Insurance & Cashless", desc: "Empanelled with major insurance providers and TPAs for seamless cashless hospitalization.", link: "/facilities/insurance", accent: "#38BDF8", gridClass: "sm:col-span-2 sm:max-w-[calc(50%-0.75rem)] sm:mx-auto lg:max-w-none lg:mx-0 lg:col-span-2 lg:col-start-4" },
             ].map((f, i) => (
               <motion.div
                 key={i}

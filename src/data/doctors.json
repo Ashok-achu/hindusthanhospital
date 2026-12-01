@@ -9,7 +9,6 @@
     "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. M.R. JAYMOHAN UNNITHAN.jpg"
-    
   },
   {
     "id": 2,
@@ -21,7 +20,6 @@
     "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. K.SRIKANTH.jpg"
-    
   },
   {
     "id": 3,
@@ -33,7 +31,6 @@
     "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/Dr. Nandagopal.png"
-    
   },
   {
     "id": 4,
@@ -45,7 +42,6 @@
     "department": "PULMONOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. S. NAGARAJAN.jpg"
-    
   },
   {
     "id": 9,
@@ -57,7 +53,6 @@
     "department": "ORTHOPEDICS",
     "gender": "Male",
     "image": "assets/Final/DR. K.VINODH.jpg"
-    
   },
   {
     "id": 18,
@@ -69,19 +64,6 @@
     "department": "NEUROLOGY",
     "gender": "Male",
     "image": "assets/Final/DR Ramkumar.jpeg"
-    
-  },
-  {
-    "id": 5,
-    "name": "Dr. M. Sathish Kumar",
-    "fullName": "Dr. M. Sathish Kumar",
-    "qualification": "MD, DNB (Cardiology)",
-    "designation": "Consultant Cardiologist",
-    "speciality": "CARDIOLOGY",
-    "department": "CARDIOLOGY",
-    "gender": "Male",
-    "image": "assets/Final/DR.  M.SATHISH KUMAR .jpg"
-    
   },
   {
     "id": 6,
@@ -93,7 +75,17 @@
     "department": "CARDIOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. P.R.VAIDYNATHAN.jpg"
-    
+  },
+  {
+    "id": 5,
+    "name": "Dr. M. Sathish Kumar",
+    "fullName": "Dr. M. Sathish Kumar",
+    "qualification": "MD, DNB (Cardiology)",
+    "designation": "Consultant Cardiologist",
+    "speciality": "CARDIOLOGY",
+    "department": "CARDIOLOGY",
+    "gender": "Male",
+    "image": "assets/Final/DR.  M.SATHISH KUMAR .jpg"
   },
   {
     "id": 7,
@@ -105,7 +97,6 @@
     "department": "GENERAL AND LAPROSCOPIC SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR. S. BALAKUMAR.jpg"
-    
   },
   {
     "id": 8,
@@ -117,7 +108,6 @@
     "department": "GENERAL AND LAPROSCOPIC SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR. V.P.SHANUMGA SUNDARAM.jpg"
-    
   },
   {
     "id": 12,
@@ -129,7 +119,6 @@
     "department": "DIABETOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR. M. SENTHILKUMAR.jpg"
-    
   },
   {
     "id": 13,
@@ -141,7 +130,6 @@
     "department": "RADIOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR.S. SANGEETHA.jpg"
-    
   },
   {
     "id": 14,
@@ -164,7 +152,6 @@
     "department": "ENT",
     "gender": "Male",
     "image": "assets/Final/DR. V. VENKATRAMAN.jpg"
-    
   },
   {
     "id": 22,
@@ -176,7 +163,6 @@
     "department": "OBSTETRICS AND GYNAECOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR.PONNI SUNDER.jpg"
-    
   },
   {
     "id": 23,
@@ -188,7 +174,6 @@
     "department": "OBSTETRICS AND GYNAECOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR.K.KOKILA.jpg"
-    
   },
   {
     "id": 21,
@@ -200,7 +185,6 @@
     "department": "OBSTETRICS AND GYNAECOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR.S.ABINAYA.jpg"
-    
   },
   {
     "id": 55,
@@ -223,7 +207,6 @@
     "department": "PAEDIATRICS",
     "gender": "Male",
     "image": "assets/Final/DR. P. SENTHILKUMAR.jpg"
-    
   },
   {
     "id": 25,
@@ -235,7 +218,6 @@
     "department": "PAEDIATRICS",
     "gender": "Female",
     "image": "assets/Final/DR. V. SHANUMGAPRIYA.jpg"
-    
   },
   {
     "id": 26,
@@ -269,7 +251,6 @@
     "department": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR. M. RAMALINGAM.jpg"
-  
   },
   {
     "id": 29,
@@ -281,7 +262,6 @@
     "department": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
     "gender": "Male",
     "image": "assets/Final/DR.K. SENTHILjpg.jpg"
-    
   },
   {
     "id": 30,
@@ -293,7 +273,6 @@
     "department": "UROLOGY & KIDNEY TRANSPLANT SURGERY",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
-    
   },
   {
     "id": 31,
@@ -305,7 +284,6 @@
     "department": "NEPHROLOGY & KIDNEY TRANSPLANTATION",
     "gender": "Male",
     "image": "assets/Final/DR. R. GANDHIMOHAN.jpg"
-    
   },
   {
     "id": 32,
@@ -317,7 +295,6 @@
     "department": "PSYCHIATRY",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
-    
   },
   {
     "id": 52,
@@ -329,7 +306,6 @@
     "department": "PSYCHIATRY",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
-    
   },
   {
     "id": 33,
@@ -341,7 +317,6 @@
     "department": "ARTHROSCOPY",
     "gender": "Male",
     "image": "assets/Final/DR.R. JAYAKUMAR.jpg"
-   
   },
   {
     "id": 35,
@@ -353,7 +328,6 @@
     "department": "DENTAL & FACIO MAXILLARY",
     "gender": "Male",
     "image": "assets/Final/DR. PRADEEP RAJA.jpg"
-  
   },
   {
     "id": 36,
@@ -365,7 +339,6 @@
     "department": "DENTAL & FACIO MAXILLARY",
     "gender": "Female",
     "image": "assets/Final/Dummydoctor.jpg"
-   
   },
   {
     "id": 40,
@@ -377,7 +350,6 @@
     "department": "ONCOLOGY",
     "gender": "Male",
     "image": "assets/Final/DR.N.SELVARAJ.jpg"
-   
   },
   {
     "id": 44,
@@ -400,7 +372,7 @@
     "department": "INTENSIVISTS & CRITICAL CARE",
     "gender": "Male",
     "image": "assets/Final/Dr. Alwin.png"
-    },
+  },
   {
     "id": 42,
     "name": "Dr. Venkatesh",
@@ -411,7 +383,6 @@
     "department": "ANAESTHESIOLOGY",
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
-    
   },
   {
     "id": 43,
@@ -423,6 +394,5 @@
     "department": "ANAESTHESIOLOGY",
     "gender": "Female",
     "image": "assets/Final/DR. S.SARANYA VISHUMATHY.jpg"
-    
   }
 ]

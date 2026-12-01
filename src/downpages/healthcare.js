@@ -200,33 +200,6 @@ export default function Healthcare() {
                     </div>
 
                 </div>
-
-                {/* Quick Department Pill Jump Bar */}
-                <div className="mt-4 flex items-center gap-2 overflow-x-auto pb-2 scrollbar-thin">
-                    <button
-                        onClick={() => setFilters({ ...filters, speciality: "" })}
-                        className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
-                            filters.speciality === ""
-                                ? "bg-slate-900 text-white shadow"
-                                : "bg-white text-slate-700 border border-slate-200 hover:border-slate-400"
-                        }`}
-                    >
-                        ALL
-                    </button>
-                    {allDepartments.map(dept => (
-                        <button
-                            key={dept}
-                            onClick={() => setFilters({ ...filters, speciality: dept })}
-                            className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
-                                filters.speciality.toUpperCase() === dept
-                                    ? "bg-[#B61B1F] text-white shadow"
-                                    : "bg-white text-slate-700 border border-slate-200 hover:border-slate-400 hover:text-[#B61B1F]"
-                            }`}
-                        >
-                            {dept}
-                        </button>
-                    ))}
-                </div>
             </div>
 
             {/* DOCTORS LIST GROUPED BY DEPARTMENT */}
@@ -291,11 +264,6 @@ export default function Healthcare() {
                                                             : "object-cover object-[center_25%]"
                                                     }`}
                                                 />
-                                                {doc.type && (
-                                                    <span className="absolute top-3 right-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">
-                                                        {doc.type === "full-time" ? "Full Time" : doc.type === "regular-op" ? "Regular OP" : "Part Time"}
-                                                    </span>
-                                                )}
                                             </div>
 
                                             <h3 className="font-bold text-base sm:text-lg text-slate-900 leading-snug group-hover:text-[#B61B1F] transition">
