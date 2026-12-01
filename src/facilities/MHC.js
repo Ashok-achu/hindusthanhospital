@@ -29,7 +29,7 @@ const FOOT_LAB_PACKAGES = [
       "Biothesiometer Test",
       "ABI / TBI Doppler Test",
       "Fundus Scan",
-      "Pedia Scan"
+      "Podia Scan"
     ]
   },
   {
