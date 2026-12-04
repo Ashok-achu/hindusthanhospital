@@ -362,17 +362,7 @@
     "gender": "Male",
     "image": "assets/Final/Dummydoctor.jpg"
   },
-  {
-    "id": 41,
-    "name": "Dr. Alwin",
-    "fullName": "Dr. Alwin",
-    "qualification": "MBBS, MD",
-    "designation": "Consultant Intensivist & Critical Care Specialist",
-    "speciality": "INTENSIVISTS & CRITICAL CARE",
-    "department": "INTENSIVISTS & CRITICAL CARE",
-    "gender": "Male",
-    "image": "assets/Final/Dr. Alwin.png"
-  },
+  
   {
     "id": 42,
     "name": "Dr. Venkatesh",

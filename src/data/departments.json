@@ -303,8 +303,8 @@
       "Ambulance Services"
     ],
     "gallery": [
-      "assets/set2/Emergency medicine edited.jpg",
-      "assets/set2/EMR_.jpg"
+      "assets/set2/Emergency medicine edited.jpg"
+      
     ],
     "hideKeyServices": true,
     "hidePatientJourney": true
@@ -738,16 +738,11 @@
         "designation": "Senior Anaesthesiologist",
         "image": "assets/Final/DR. S.SARANYA VISHUMATHY.jpg",
         "description": "Experienced anaesthesiologist specializing in perioperative anaesthesia, intensive care and critical care management."
-      },
-      {
-        "name": "Dr. Alwin",
-        "designation": "Intensivist",
-        "image": "assets/Final/Dr. Alwin.png",
-        "description": "Specialist in intensive care medicine, critical care monitoring, ventilator support and multidisciplinary ICU management."
       }
+      
     ],
     "gallery": [
-      "assets/set1/Icu.jpg"
+      
     ],
     "hidePatientJourney": true,
     "hideKeyServices": true
@@ -894,11 +889,7 @@
         "designation": "Obstetrician & Gynaecologist",
         "image": "assets/Final/DR.PONNI SUNDER.jpg"
       },
-      {
-        "name": "Dr. Malathy",
-        "designation": "Obstetrician & Gynaecologist",
-        "image": "assets/Final/Dummydoctor.jpg"
-      },
+      
       {
         "name": "Dr. K. Kokila",
         "designation": "Obstetrician & Gynaecologist",
@@ -1111,8 +1102,6 @@
     ],
     "gallery": [
       "assets/set2/Paediatrics.jpg",
-      "assets/set2/Paediatrics_(1).jpg",
-      "assets/set2/Paediatrics_.jpg",
       "assets/set2/NICU.jpg",
       "assets/set2/NICU PHOTOTHERAPY.jpg",
       "assets/set2/TRANSPORT INCUBATOR.jpg",
@@ -1486,7 +1475,6 @@
       "Paediatric Rehabilitation"
     ],
     "gallery": [
-      "assets/set2/Physiotherapy_.jpg",
       "assets/set2/Physiotherapy_(1).jpg",
       "assets/set2/Physiotherapy_(2).jpg"
     ]
