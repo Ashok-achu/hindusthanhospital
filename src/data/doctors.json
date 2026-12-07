@@ -239,7 +239,18 @@
     "speciality": "PAEDIATRICS",
     "department": "PAEDIATRICS",
     "gender": "Male",
-    "image": "assets/Final/Dummydoctor.jpg"
+    "image": "assets/Final/DR. R.P. DHARMENDRA.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Dr. B.S. Ezhil Mathi",
+    "fullName": "Dr. B.S. Ezhil Mathi",
+    "qualification": "MBBS., DNB(Paediatrics)",
+    "designation": "Consultant Paediatrician",
+    "speciality": "PAEDIATRICS",
+    "department": "PAEDIATRICS",
+    "gender": "Female",
+    "image": "assets/Final/DR. B.S. EZHIL MATHI.jpg"
   },
   {
     "id": 28,

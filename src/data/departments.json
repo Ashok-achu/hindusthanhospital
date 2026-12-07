@@ -1098,6 +1098,11 @@
         "name": "Dr. Sathyan V.K",
         "designation": "Consultant Paediatrician",
         "image": "assets/Final/Dummydoctor.jpg"
+      },
+      {
+        "name": "Dr. B.S. Ezhil Mathi",
+        "designation": "MBBS., DNB(Paediatrics) — Consultant Paediatrician",
+        "image": "assets/Final/DR. B.S. EZHIL MATHI.jpg"
       }
     ],
     "gallery": [
@@ -1138,7 +1143,7 @@
       {
         "name": "Dr. Dharmendra R",
         "designation": "Senior Consultant Paediatric Surgeon",
-        "image": "assets/Final/Dummydoctor.jpg",
+        "image": "assets/Final/DR. R.P. DHARMENDRA.jpg",
         "description": "Dr. Dharmendra R is a Senior Consultant Paediatric Surgeon specializing in neonatal surgery, congenital anomalies, minimally invasive paediatric surgery, paediatric urology, and emergency surgical care for infants and children."
       }
     ],
