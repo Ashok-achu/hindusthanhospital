@@ -257,7 +257,7 @@ function PackageCard({ pkg, onBook, compact = false }) {
           Book Appointment
         </button>
         <a
-          href={`https://wa.me/917339095561?text=I want to enquire about ${pkg.name}`}
+          href={`https://wa.me/919994159010?text=I want to enquire about ${pkg.name}`}
           target="_blank"
           rel="noopener noreferrer"
           className="w-full border border-rose-500 text-rose-600 py-2.5 rounded-xl text-center font-semibold text-sm hover:bg-rose-50 transition"

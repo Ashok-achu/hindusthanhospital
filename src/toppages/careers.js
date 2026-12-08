@@ -4,7 +4,7 @@ import { FaMapMarkerAlt, FaClock, FaTimes } from "react-icons/fa";
 import hero from "../assets/bannerimage/career.png";
 import cimg from "../assets/bannerimage/trustedcare.png";
 
-const HOSPITAL_EMAIL = "hindusthanreception@gmail.com";
+const HOSPITAL_EMAIL = "hr@hindusthanhospital.com";
 
 export default function Careers() {
   const jobs = [

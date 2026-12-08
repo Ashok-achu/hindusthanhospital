@@ -94,7 +94,7 @@ const LinkList = ({ title, links }) => (
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white/80 transition-all hover:-translate-y-0.5 hover:border-[#B61B1F] hover:bg-[#B61B1F] hover:text-white">
                 <FaPhone size={15} />
               </a>
-              <a href="https://wa.me/917339095561" target="_blank" rel="noopener noreferrer" title="WhatsApp"
+              <a href="https://wa.me/919994159010" target="_blank" rel="noopener noreferrer" title="WhatsApp"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white/80 transition-all hover:-translate-y-0.5 hover:border-[#25D366] hover:bg-[#25D366] hover:text-white">
                 <FaWhatsapp size={15} />
               </a>

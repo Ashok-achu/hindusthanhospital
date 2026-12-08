@@ -1,10 +1,12 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import { FaQuoteLeft, FaStar } from "react-icons/fa";
 import hero from "../assets/bannerimage/testimonial.png";
 import trustedCareImg from "../assets/bannerimage/trustedcare.png";
 
 export default function Testimonials() {
+  const navigate = useNavigate();
 
   /* ================= REAL REVIEWS ================= */
 
@@ -210,7 +212,10 @@ Our expert doctors and compassionate staff are here to provide the best healthca
 
 </p>
 
-<button className="mt-7 bg-gradient-to-r from-blue-700 to-blue-900 hover:from-blue-800 hover:to-blue-950 text-white font-semibold px-9 py-3 rounded-full shadow-lg transition hover:scale-105">
+<button
+  onClick={() => navigate("/appointment")}
+  className="mt-7 bg-gradient-to-r from-blue-700 to-blue-900 hover:from-blue-800 hover:to-blue-950 text-white font-semibold px-9 py-3 rounded-full shadow-lg transition hover:scale-105"
+>
 
 MAKE APPOINTMENT
 
