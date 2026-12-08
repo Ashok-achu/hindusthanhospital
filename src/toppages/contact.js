@@ -106,7 +106,7 @@ Symptoms / Message: ${form.message || "None"}
 
 💬 *Message*: ${form.message || "None"}`;
 
-      window.open(`https://wa.me/916380015975?text=${encodeURIComponent(waMsg)}`, "_blank");
+      window.open(`https://wa.me/919994159010?text=${encodeURIComponent(waMsg)}`, "_blank");
       setSuccess(true);
       // Send email via mailto to the specified address
       const mailtoLink = `mailto:ashokachu.17@gmail.com?subject=Appointment%20Request&body=${encodeURIComponent(formattedMessage)}`;

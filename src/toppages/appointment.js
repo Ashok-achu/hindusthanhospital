@@ -55,7 +55,7 @@ Message : ${form.message}
 `;
 
     window.open(
-      `https://wa.me/916380015975?text=${encodeURIComponent(message)}`,
+      `https://wa.me/919994159010?text=${encodeURIComponent(message)}`,
       "_blank"
     );
 

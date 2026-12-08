@@ -672,7 +672,7 @@ export default function Home() {
 📅 *Preferred Date*: ${bookingForm.date || "N/A"}
 💬 *Symptoms/Notes*: ${bookingForm.message || "None"}`;
 
-    window.open(`https://wa.me/916380015975?text=${encodeURIComponent(message)}`, "_blank");
+    window.open(`https://wa.me/919994159010?text=${encodeURIComponent(message)}`, "_blank");
     setBookingSuccess(true);
     setBookingForm({
       name: "", phone: "", email: "", age: "", gender: "", department: "", doctor: "", date: "",  message: ""
