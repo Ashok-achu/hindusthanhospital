@@ -11,7 +11,6 @@ export default function Footer() {
   ];
 
   const careLinks = [
-    { label: "All Specialities", to: "/specialities" },
     { label: "Foot Lab Packages", to: "/facilities/mhc" },
     { label: "Ambulance", to: "/facilities/ambulance" },
     { label: "Birth Center", to: "/facilities/birthing-centre" },
