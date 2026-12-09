@@ -84,7 +84,7 @@ $body = "<!DOCTYPE html>
 </body>
 </html>";
 
-$to = 'hindusthanreception@gmail.com';
+$to = 'hr@hindusthanhospital.com';
 $subject = "New Career Application - {$name} ({$position})";
 
 $headers = [
@@ -113,6 +113,6 @@ if ($sent) {
   http_response_code(500);
   echo json_encode([
     'success' => false,
-    'message' => 'Mail server could not deliver right now. Please email hindusthanreception@gmail.com directly.'
+    'message' => 'Mail server could not deliver right now. Please email hr@hindusthanhospital.com directly.'
   ]);
 }
