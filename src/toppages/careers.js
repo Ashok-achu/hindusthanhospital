@@ -10,6 +10,15 @@ export default function Careers() {
   const jobs = [
     {
       id: 1,
+      title: "Radiologist",
+      Exp: "0-1",
+      location: "Coimbatore",
+      vacancy: "1",
+      qualification: "DMRD, DNBS",
+      salary: "As per Hospital Norms",
+    },
+    {
+      id: 2,
       title: "Admin Assistant",
       location: "Coimbatore",
       vacancy: "01",
@@ -126,8 +135,13 @@ export default function Careers() {
               </div>
 
               <div className="mt-4 space-y-1.5 text-sm text-gray-700">
+                {job.qualification && (
+                  <p><span className="font-semibold text-blue-900">Qualification:</span> {job.qualification}</p>
+                )}
                 <p><span className="font-semibold text-blue-900">Salary:</span> {job.salary}</p>
-                <p><span className="font-semibold text-blue-900">Eligibility:</span> {job.eligibility}</p>
+                {job.eligibility && (
+                  <p><span className="font-semibold text-blue-900">Eligibility:</span> {job.eligibility}</p>
+                )}
               </div>
 
               <div className="flex gap-3 mt-6">
@@ -188,8 +202,13 @@ export default function Careers() {
             <div className="mt-4 space-y-2 text-sm text-gray-700">
               <p><span className="font-semibold text-blue-900">Location:</span> {selectedJob.location}</p>
               <p><span className="font-semibold text-blue-900">Vacancy:</span> {selectedJob.vacancy}</p>
+              {selectedJob.qualification && (
+                <p><span className="font-semibold text-blue-900">Qualification:</span> {selectedJob.qualification}</p>
+              )}
               <p><span className="font-semibold text-blue-900">Salary:</span> {selectedJob.salary}</p>
-              <p><span className="font-semibold text-blue-900">Eligibility:</span> {selectedJob.eligibility}</p>
+              {selectedJob.eligibility && (
+                <p><span className="font-semibold text-blue-900">Eligibility:</span> {selectedJob.eligibility}</p>
+              )}
             </div>
             <div className="mt-6 flex justify-end gap-3">
               <button
