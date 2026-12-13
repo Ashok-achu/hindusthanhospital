@@ -118,7 +118,7 @@ Message : ${form.message}
           </h2>
 
           <p className="mt-3 text-gray-600">
-            For appointment support, email <a className="font-semibold text-rose-600" href="mailto:hindusthanreception@gmail.com">hindusthanreception@gmail.com</a>.
+            For appointment support, email <a className="font-semibold text-rose-600" href="mailto:reception@hindusthanhospital.com">reception@hindusthanhospital.com</a>.
           </p>
 
           {/* NAME + PHONE */}

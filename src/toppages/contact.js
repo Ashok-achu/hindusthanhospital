@@ -75,7 +75,7 @@ Symptoms / Message: ${form.message || "None"}
     .then(() => {
       setSuccess(true);
       // Send email via mailto to the specified address
-      const mailtoLink = `mailto:ashokachu.17@gmail.com?subject=Appointment%20Request&body=${encodeURIComponent(formattedMessage)}`;
+      const mailtoLink = `mailto:reception@hindusthanhospital.com?subject=Appointment%20Request&body=${encodeURIComponent(formattedMessage)}`;
       window.open(mailtoLink, "_blank");
       setForm({
         name: "",
@@ -109,7 +109,7 @@ Symptoms / Message: ${form.message || "None"}
       window.open(`https://wa.me/919994159010?text=${encodeURIComponent(waMsg)}`, "_blank");
       setSuccess(true);
       // Send email via mailto to the specified address
-      const mailtoLink = `mailto:ashokachu.17@gmail.com?subject=Appointment%20Request&body=${encodeURIComponent(formattedMessage)}`;
+      const mailtoLink = `mailto:reception@hindusthanhospital.com?subject=Appointment%20Request&body=${encodeURIComponent(formattedMessage)}`;
       window.open(mailtoLink, "_blank");
       setLoading(false);
       setTimeout(() => setSuccess(false), 5000);
