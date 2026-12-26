@@ -25,6 +25,14 @@ export default function Careers() {
       eligibility: "Fresher and experienced candidates may apply",
       salary: "As per Hospital Norms",
     },
+    {
+      id: 3,
+      title: "Typist",
+      location: "Coimbatore",
+      qualification: "Any Degree",
+      experience: "One Year in the Hospital Field",
+      salary: "As per Industry Standards",
+    },
   ];
 
   const [selectedJob, setSelectedJob] = useState(null);
@@ -131,12 +139,17 @@ export default function Careers() {
 
               <div className="flex items-center gap-4 mt-3 text-sm text-gray-600">
                 <span className="flex items-center gap-1"><FaMapMarkerAlt /> {job.location}</span>
-                <span className="flex items-center gap-1"><FaClock /> Vacancy: {job.vacancy}</span>
+                {job.vacancy && (
+                  <span className="flex items-center gap-1"><FaClock /> Vacancy: {job.vacancy}</span>
+                )}
               </div>
 
               <div className="mt-4 space-y-1.5 text-sm text-gray-700">
                 {job.qualification && (
                   <p><span className="font-semibold text-blue-900">Qualification:</span> {job.qualification}</p>
+                )}
+                {job.experience && (
+                  <p><span className="font-semibold text-blue-900">Experience:</span> {job.experience}</p>
                 )}
                 <p><span className="font-semibold text-blue-900">Salary:</span> {job.salary}</p>
                 {job.eligibility && (
@@ -201,9 +214,14 @@ export default function Careers() {
             <h3 className="text-2xl font-bold text-blue-900">{selectedJob.title}</h3>
             <div className="mt-4 space-y-2 text-sm text-gray-700">
               <p><span className="font-semibold text-blue-900">Location:</span> {selectedJob.location}</p>
-              <p><span className="font-semibold text-blue-900">Vacancy:</span> {selectedJob.vacancy}</p>
+              {selectedJob.vacancy && (
+                <p><span className="font-semibold text-blue-900">Vacancy:</span> {selectedJob.vacancy}</p>
+              )}
               {selectedJob.qualification && (
                 <p><span className="font-semibold text-blue-900">Qualification:</span> {selectedJob.qualification}</p>
+              )}
+              {selectedJob.experience && (
+                <p><span className="font-semibold text-blue-900">Experience:</span> {selectedJob.experience}</p>
               )}
               <p><span className="font-semibold text-blue-900">Salary:</span> {selectedJob.salary}</p>
               {selectedJob.eligibility && (
